@@ -130,3 +130,13 @@ Uma página só deve ser considerada pronta quando:
 
 Critérios técnicos e metas mensuráveis devem ser especificados por etapa, com
 resultados verificados em vez de presumidos.
+
+## Decisões aprovadas — Etapa 1: escopo e navegação da v1 (17/12/2026)
+
+- Menu da v1: Início · Aprender · Suporte + botão destacado "Baixar na Google Play".
+- Rotas da v1: Início (/), Aprender (/aprender), Funções (/aprender/funcoes) e Suporte (/suporte).
+- A home apresenta o app; não haverá página "O App" separada na v1.
+- A aula de Funções é pública, sem conta: explicação curta, gráfico, exemplo resolvido e três exercícios com gabarito revelável.
+- Suporte apenas por e-mail (suporte.calculotrivial@gmail.com), sem formulário na v1.
+- Rodapé com Suporte, Google Play e Privacidade — o link de Privacidade só entra após confirmação do endereço oficial da política existente.
+- Fora da v1: demais páginas previstas, novas aulas, laboratório JSXGraph, demonstrações, Tutor Trivial, autenticação/sincronização de progresso e reformulação da logomarca.

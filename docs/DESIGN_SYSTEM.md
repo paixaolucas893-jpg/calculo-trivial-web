@@ -83,3 +83,24 @@ Antes de transformar este guia em tokens ou UI, validar a logomarca, a fonte, os
 contrastes, as imagens reais disponíveis e as aplicações prioritárias. Registrar
 decisões aprovadas e manter esta documentação atualizada; itens provisórios
 devem continuar identificados como tais.
+
+## Decisões aprovadas — Etapa 2: Design System Web (17/12/2026)
+
+### Tokens complementares (contraste validado)
+- Texto secundário: #475467 (7,7:1 sobre branco)
+- Azul hover: #1D4ED8 (texto branco 6,7:1)
+- Texto em seção escura: #E6EDF7 / secundário #A8B8CC sobre #07111F
+- Borda: #D9E2EC · Erro: #B42318 · Sucesso: #027A48 (sempre com texto/ícone, nunca só cor)
+- Ciano #06B6D4: acento sobre fundo escuro ou detalhe decorativo; nunca texto, link ou foco em fundo claro (2,4:1)
+
+### Tipografia
+- Roboto 400/500/700 via next/font, escala fluida com clamp
+- Corpo 1rem–1,125rem, entrelinha 1,6, largura de leitura ~68ch
+
+### Espaçamento e componentes
+- Base 4/8px; seções 48px (celular) a 80–96px (desktop); container ~1120px
+- Botão primário: azul principal, texto branco, altura mínima 48px, raio 12px
+- Foco visível: contorno de 3px com afastamento em todo elemento interativo
+- Cards: branco, borda fina, sombra sutil, raio 16px; hover só em card clicável
+- Movimento discreto, respeitando prefers-reduced-motion
+- Mobile-first, sem menu hambúrguer; botão da Play encurta para "Baixar app" no celular
