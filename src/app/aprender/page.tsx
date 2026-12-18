@@ -1,5 +1,7 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
+import BuscaAulas from "@/components/busca/BuscaAulas";
+import PainelProgresso from "@/components/progresso/PainelProgresso";
 import StatusAula from "@/components/progresso/StatusAula";
 
 export const metadata: Metadata = {
@@ -25,6 +27,46 @@ export default function AprenderPage() {
         exemplo resolvido passo a passo e exercícios com gabarito pra você
         conferir depois de tentar.
       </p>
+
+      <div className="mt-10 empty:mt-0">
+        <PainelProgresso />
+      </div>
+
+      <div className="mt-8">
+        <BuscaAulas />
+      </div>
+
+      <Link
+        href="/aprender/laboratorio"
+        className="mt-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-profundo p-6 text-texto-claro transition-colors hover:bg-primaria-hover"
+      >
+        <span>
+          <span className="block text-lg font-bold">
+            Laboratório de gráficos interativos
+          </span>
+          <span className="mt-1 block text-texto-claro-secundario">
+            Mexa nos coeficientes e veja a curva, o vértice e a tangente
+            mudarem ao vivo.
+          </span>
+        </span>
+        <span className="font-medium text-ciano">Abrir o laboratório →</span>
+      </Link>
+
+      <Link
+        href="/aprender/diagnostico"
+        className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-borda bg-superficie p-6 transition-colors hover:border-primaria"
+      >
+        <span>
+          <span className="block text-lg font-bold text-texto">
+            Não sabe por onde começar?
+          </span>
+          <span className="mt-1 block text-texto-secundario">
+            Faça o teste diagnóstico de 12 questões e descubra seu ponto de
+            partida na trilha.
+          </span>
+        </span>
+        <span className="font-medium text-primaria">Fazer o teste →</span>
+      </Link>
 
       <article className="mt-12 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
         <div>
