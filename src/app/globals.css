@@ -109,3 +109,20 @@
 @keyframes blink {
   50% { opacity: 0; }
 }
+
+.revelar {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.revelar.revelado {
+  opacity: 1;
+  transform: translateY(0);
+}
+main a.rounded-2xl {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+main a.rounded-2xl:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(16, 24, 40, 0.12);
+}

@@ -14,7 +14,7 @@ const highlights = [
   {
     title: "Aulas públicas, sem conta",
     description:
-      "Sete aulas gratuitas no navegador, do pré-cálculo às integrais: gráfico, exemplo resolvido, exercícios com gabarito e atividades interativas.",
+      "Oito aulas gratuitas no navegador, do pré-cálculo às aplicações da derivada: gráfico, exemplo resolvido, exercícios com gabarito e atividades interativas.",
     href: "/aprender",
     action: "Ver as aulas",
   },
@@ -91,6 +91,14 @@ const trail = [
     id: "integrais" as const,
     formula: "∫ x² dx = x³/3 + C",
     href: "/aprender/integrais",
+  },
+  {
+    step: "Aula 6 · Cálculo",
+    title: "Aplicações da derivada",
+    description: "Máximos, mínimos e otimização: onde a função vira.",
+    id: "aplicacoes-da-derivada" as const,
+    formula: "f′(x) = 0",
+    href: "/aprender/aplicacoes-da-derivada",
   },
 ];
 
@@ -172,7 +180,7 @@ export default function Home() {
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-texto-claro-secundario">
               Conheça o aplicativo Cálculo Trivial e estude pela trilha de
-              aulas públicas, sem criar conta: do pré-cálculo às integrais,
+              aulas públicas, sem criar conta: do pré-cálculo às aplicações da derivada,
               com explicação, gráfico, exemplo resolvido e atividades
               interativas.
             </p>
@@ -201,6 +209,40 @@ export default function Home() {
       </section>
 
 
+      <section aria-label="Laboratório e teste diagnóstico" className="bg-fundo">
+        <div className="mx-auto max-w-[1120px] px-4 pb-14 sm:px-6 lg:pb-20">
+          <Link
+            href="/aprender/laboratorio"
+            className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-profundo p-6 text-texto-claro transition-transform hover:-translate-y-0.5"
+          >
+            <span>
+              <span className="block text-lg font-bold">
+                Laboratório de gráficos interativos
+              </span>
+              <span className="mt-1 block text-texto-claro-secundario">
+                Mexa nos coeficientes e veja a curva, o vértice e a tangente
+                mudarem ao vivo.
+              </span>
+            </span>
+            <span className="font-medium text-ciano">Abrir o laboratório →</span>
+          </Link>
+          <Link
+            href="/aprender/diagnostico"
+            className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-borda bg-superficie p-6 transition-colors hover:border-primaria"
+          >
+            <span>
+              <span className="block text-lg font-bold text-texto">
+                Não sabe por onde começar?
+              </span>
+              <span className="mt-1 block text-texto-secundario">
+                Faça o teste diagnóstico de 16 questões e descubra seu ponto
+                de partida na trilha.
+              </span>
+            </span>
+            <span className="font-medium text-primaria">Fazer o teste →</span>
+          </Link>
+        </div>
+      </section>
       <section aria-labelledby="trilha" className="bg-superficie">
         <div className="mx-auto max-w-[1120px] px-4 py-14 sm:px-6 lg:py-20">
           <div className="mb-10 empty:mb-0">
@@ -254,40 +296,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section aria-label="Laboratório e teste diagnóstico" className="bg-fundo">
-        <div className="mx-auto max-w-[1120px] px-4 pb-14 sm:px-6 lg:pb-20">
-          <Link
-            href="/aprender/laboratorio"
-            className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-profundo p-6 text-texto-claro transition-transform hover:-translate-y-0.5"
-          >
-            <span>
-              <span className="block text-lg font-bold">
-                Laboratório de gráficos interativos
-              </span>
-              <span className="mt-1 block text-texto-claro-secundario">
-                Mexa nos coeficientes e veja a curva, o vértice e a tangente
-                mudarem ao vivo.
-              </span>
-            </span>
-            <span className="font-medium text-ciano">Abrir o laboratório →</span>
-          </Link>
-          <Link
-            href="/aprender/diagnostico"
-            className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-borda bg-superficie p-6 transition-colors hover:border-primaria"
-          >
-            <span>
-              <span className="block text-lg font-bold text-texto">
-                Não sabe por onde começar?
-              </span>
-              <span className="mt-1 block text-texto-secundario">
-                Faça o teste diagnóstico de 14 questões e descubra seu ponto
-                de partida na trilha.
-              </span>
-            </span>
-            <span className="font-medium text-primaria">Fazer o teste →</span>
-          </Link>
-        </div>
-      </section>
 
       <section aria-labelledby="comecar" className="bg-fundo">
         <div className="mx-auto max-w-[1120px] px-4 py-14 sm:px-6 lg:py-20">
