@@ -1,4 +1,4 @@
-Ôªøimport Link from "next/link";
+import Link from "next/link";
 import PainelProgresso from "@/components/progresso/PainelProgresso";
 import StatusAula from "@/components/progresso/StatusAula";
 import {
@@ -12,16 +12,16 @@ const GOOGLE_PLAY_URL =
 
 const highlights = [
   {
-    title: "Aulas p√∫blicas, sem conta",
+    title: "Aulas p˙blicas, sem conta",
     description:
-      "Dez aulas gratuitas no navegador, do pr√©-c√°lculo √†s aplica√ß√µes da derivada: gr√°fico, exemplo resolvido, exerc√≠cios com gabarito e atividades interativas.",
+      "Dez aulas gratuitas no navegador, do prÈ-c·lculo ‡s aplicaÁıes da integral: gr·fico, exemplo resolvido, exercÌcios com gabarito e atividades interativas.",
     href: "/aprender",
     action: "Ver as aulas",
   },
   {
     title: "Aplicativo Android",
     description:
-      "Leve o C√°lculo Trivial no celular e continue estudando onde estiver, pela Google Play.",
+      "Leve o C·lculo Trivial no celular e continue estudando onde estiver, pela Google Play.",
     href: GOOGLE_PLAY_URL,
     action: "Baixar na Google Play",
     external: true,
@@ -29,7 +29,7 @@ const highlights = [
   {
     title: "Suporte direto",
     description:
-      "D√∫vida, problema ou sugest√£o? Fale com a gente pelo e-mail de suporte.",
+      "D˙vida, problema ou sugest„o? Fale com a gente pelo e-mail de suporte.",
     href: "/suporte",
     action: "Ir para o suporte",
   },
@@ -37,83 +37,83 @@ const highlights = [
 
 const trail = [
   {
-    step: "Aula 1 ¬∑ Pr√©-c√°lculo",
-    title: "Fun√ß√µes",
-    description: "A m√°quina de transformar n√∫meros: conceito, nota√ß√£o f(x), tabela e gr√°fico.",
+    step: "Aula 1 ∑ PrÈ-c·lculo",
+    title: "FunÁıes",
+    description: "A m·quina de transformar n˙meros: conceito, notaÁ„o f(x), tabela e gr·fico.",
     id: "funcoes" as const,
     formula: "f(x) = 2x + 1",
     href: "/aprender/funcoes",
   },
   {
-    step: "Pr√©-c√°lculo ¬∑ Complemento",
-    title: "Fun√ß√£o afim e quadr√°tica",
-    description: "Reta e par√°bola: inclina√ß√£o, intercepto, ra√≠zes e v√©rtice.",
+    step: "PrÈ-c·lculo ∑ Complemento",
+    title: "FunÁ„o afim e quadr·tica",
+    description: "Reta e par·bola: inclinaÁ„o, intercepto, raÌzes e vÈrtice.",
     id: "funcao-afim-e-quadratica" as const,
-    formula: "f(x) = ax¬≤ + bx + c",
+    formula: "f(x) = ax≤ + bx + c",
     href: "/aprender/funcao-afim-e-quadratica",
   },
   {
-    step: "Pr√©-c√°lculo ¬∑ Complemento",
+    step: "PrÈ-c·lculo ∑ Complemento",
     title: "Exponencial e logaritmo",
     description: "Crescimento que acelera: a^x, logaritmo como expoente e suas propriedades.",
     id: "exponencial-e-logaritmo" as const,
-    formula: "log‚ÇÇ 8 = 3",
+    formula: "log2 8 = 3",
     href: "/aprender/exponencial-e-logaritmo",
   },
   {
-    step: "Pr√©-c√°lculo ¬∑ Complemento",
+    step: "PrÈ-c·lculo ∑ Complemento",
     title: "Trigonometria",
-    description: "Seno, cosseno e o c√≠rculo: a matem√°tica das ondas.",
+    description: "Seno, cosseno e o cÌrculo: a matem·tica das ondas.",
     id: "trigonometria" as const,
-    formula: "sen¬≤x + cos¬≤x = 1",
+    formula: "sen≤x + cos≤x = 1",
     href: "/aprender/trigonometria",
   },
   {
-    step: "Aula 2 ¬∑ C√°lculo",
+    step: "Aula 2 ∑ C·lculo",
     title: "Limites",
-    description: "Para onde a fun√ß√£o est√° indo: aproxima√ß√£o, laterais e o buraco no gr√°fico.",
+    description: "Para onde a funÁ„o est· indo: aproximaÁ„o, laterais e o buraco no gr·fico.",
     id: "limites" as const,
-    formula: "lim (x‚Üí1) f(x) = 2",
+    formula: "lim (x?1) f(x) = 2",
     href: "/aprender/limites",
   },
   {
-    step: "Aula 3 ¬∑ C√°lculo",
+    step: "Aula 3 ∑ C·lculo",
     title: "Continuidade",
-    description: "Desenhar sem tirar o l√°pis do papel: as tr√™s condi√ß√µes e os tipos de descontinuidade.",
+    description: "Desenhar sem tirar o l·pis do papel: as trÍs condiÁıes e os tipos de descontinuidade.",
     id: "continuidade" as const,
     formula: "lim = f(a)",
     href: "/aprender/continuidade",
   },
   {
-    step: "Aula 4 ¬∑ C√°lculo",
+    step: "Aula 4 ∑ C·lculo",
     title: "Derivadas",
-    description: "A velocidade da mudan√ßa: reta tangente e a regra da pot√™ncia.",
+    description: "A velocidade da mudanÁa: reta tangente e a regra da potÍncia.",
     id: "derivadas" as const,
-    formula: "f‚Ä≤(x) = 2x",
+    formula: "f'(x) = 2x",
     href: "/aprender/derivadas",
   },
   {
-    step: "Aula 5 ¬∑ C√°lculo",
+    step: "Aula 5 ∑ C·lculo",
     title: "Integrais",
-    description: "A √°rea sob a curva: antiderivada, o + C e o Teorema Fundamental.",
+    description: "A ·rea sob a curva: antiderivada, o + C e o Teorema Fundamental.",
     id: "integrais" as const,
-    formula: "‚à´ x¬≤ dx = x¬≥/3 + C",
+    formula: "? x≤ dx = x≥/3 + C",
     href: "/aprender/integrais",
   },
   {
-    step: "Aula 6 ¬∑ C√°lculo",
-    title: "Aplica√ß√µes da derivada",
-    description: "M√°ximos, m√≠nimos e otimiza√ß√£o: onde a fun√ß√£o vira.",
+    step: "Aula 6 ∑ C·lculo",
+    title: "AplicaÁıes da derivada",
+    description: "M·ximos, mÌnimos e otimizaÁ„o: onde a funÁ„o vira.",
     id: "aplicacoes-da-derivada" as const,
-    formula: "f‚Ä≤(x) = 0",
+    formula: "f'(x) = 0",
     href: "/aprender/aplicacoes-da-derivada",
   },
   {
-    step: "Aula 7 ¬∑ C√°lculo",
-    title: "Aplica√ß√µes da integral",
-    description: "√Årea entre curvas, volume de revolu√ß√£o e valor m√©dio.",
+    step: "Aula 7 ∑ C·lculo",
+    title: "AplicaÁıes da integral",
+    description: "¡rea entre curvas, volume de revoluÁ„o e valor mÈdio.",
     id: "aplicacoes-da-integral" as const,
-    formula: "V = œÄ‚à´f(x)¬≤dx",
+    formula: "V = p?f(x)≤dx",
     href: "/aprender/aplicacoes-da-integral",
   },
 ];
@@ -124,7 +124,7 @@ function FunctionGraph() {
       <svg
         viewBox="0 0 520 400"
         role="img"
-        aria-label="Gr√°fico da fun√ß√£o f de x igual a x ao quadrado, uma par√°bola com v√©rtice na origem"
+        aria-label="Gr·fico da funÁ„o f de x igual a x ao quadrado, uma par·bola com vÈrtice na origem"
         className="h-auto w-full"
       >
         <defs>
@@ -167,8 +167,8 @@ function FunctionGraph() {
         </text>
       </svg>
       <figcaption className="mt-4 text-center text-lg text-texto-claro-secundario">
-        <span className="font-medium text-ciano">f(x) = x¬≤</span> ‚Äî toda
-        fun√ß√£o conta uma hist√≥ria no gr√°fico.
+        <span className="font-medium text-ciano">f(x) = x≤</span> ó toda
+        funÁ„o conta uma histÛria no gr·fico.
       </figcaption>
     </figure>
   );
@@ -179,25 +179,25 @@ export default function Home() {
     <>
       <section className="relative overflow-hidden bg-profundo text-texto-claro">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 select-none">
-          <span className="anim-float absolute right-[6%] top-10 text-6xl font-bold text-ciano/45">‚à´</span>
-          <span className="anim-float absolute right-[22%] top-32 text-3xl font-bold text-ciano/45 [animation-delay:1s]">œÄ</span>
-          <span className="anim-float absolute bottom-14 right-[10%] text-4xl font-bold text-ciano/45 [animation-delay:2s]">‚àöx</span>
-          <span className="anim-float absolute bottom-32 left-[4%] text-3xl font-bold text-destaque/40 [animation-delay:0.5s]">‚àû</span>
-          <span className="anim-float absolute left-[42%] top-8 text-2xl font-bold text-destaque/40 [animation-delay:1.5s]">Œ£</span>
+          <span className="anim-float absolute right-[6%] top-10 text-6xl font-bold text-ciano/45">?</span>
+          <span className="anim-float absolute right-[22%] top-32 text-3xl font-bold text-ciano/45 [animation-delay:1s]">p</span>
+          <span className="anim-float absolute bottom-14 right-[10%] text-4xl font-bold text-ciano/45 [animation-delay:2s]">vx</span>
+          <span className="anim-float absolute bottom-32 left-[4%] text-3xl font-bold text-destaque/40 [animation-delay:0.5s]">8</span>
+          <span className="anim-float absolute left-[42%] top-8 text-2xl font-bold text-destaque/40 [animation-delay:1.5s]">S</span>
         </div>
         <div className="relative mx-auto grid max-w-[1280px] items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-24">
           <div className="anim-fade-up">
             <p className="font-medium uppercase tracking-[0.18em] text-destaque">
-              Matem√°tica no navegador e no Android
+              Matem·tica no navegador e no Android
             </p>
             <h1 className="mt-5 text-[clamp(2.5rem,6vw,3.75rem)] font-bold leading-[1.08] tracking-tight">
-              Domine o c√°lculo.{" "}
-              <span className="text-destaque">Evolua al√©m.</span>
+              Domine o c·lculo.{" "}
+              <span className="text-destaque">Evolua alÈm.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-texto-claro-secundario">
-              Conhe√ßa o aplicativo C√°lculo Trivial e estude pela trilha de
-              aulas p√∫blicas, sem criar conta: do pr√©-c√°lculo √†s aplica√ß√µes da derivada,
-              com explica√ß√£o, gr√°fico, exemplo resolvido e atividades
+              ConheÁa o aplicativo C·lculo Trivial e estude pela trilha de
+              aulas p˙blicas, sem criar conta: do prÈ-c·lculo ‡s aplicaÁıes da integral,
+              com explicaÁ„o, gr·fico, exemplo resolvido e atividades
               interativas.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -205,7 +205,7 @@ export default function Home() {
                 href="/aprender"
                 className="flex min-h-12 items-center justify-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
               >
-                Come√ßar a trilha gratuita
+                ComeÁar a trilha gratuita
               </Link>
               <a
                 href={GOOGLE_PLAY_URL}
@@ -225,7 +225,7 @@ export default function Home() {
       </section>
 
 
-      <section aria-label="Laborat√≥rio e teste diagn√≥stico" className="bg-fundo">
+      <section aria-label="LaboratÛrio e teste diagnÛstico" className="bg-fundo">
         <div className="mx-auto max-w-[1280px] px-4 pb-14 sm:px-6 lg:pb-20">
           <Link
             href="/aprender/laboratorio"
@@ -233,14 +233,14 @@ export default function Home() {
           >
             <span>
               <span className="block text-lg font-bold">
-                Laborat√≥rio de gr√°ficos interativos
+                LaboratÛrio de gr·ficos interativos
               </span>
               <span className="mt-1 block text-texto-claro-secundario">
-                Mexa nos coeficientes e veja a curva, o v√©rtice e a tangente
+                Mexa nos coeficientes e veja a curva, o vÈrtice e a tangente
                 mudarem ao vivo.
               </span>
             </span>
-            <span className="font-medium text-ciano">Abrir o laborat√≥rio ‚Üí</span>
+            <span className="font-medium text-ciano">Abrir o laboratÛrio ?</span>
           </Link>
           <Link
             href="/aprender/diagnostico"
@@ -248,14 +248,14 @@ export default function Home() {
           >
             <span>
               <span className="block text-lg font-bold text-texto">
-                N√£o sabe por onde come√ßar?
+                N„o sabe por onde comeÁar?
               </span>
               <span className="mt-1 block text-texto-secundario">
-                Fa√ßa o teste diagn√≥stico de 20 quest√µes e descubra seu ponto
+                FaÁa o teste diagnÛstico de 20 questıes e descubra seu ponto
                 de partida na trilha.
               </span>
             </span>
-            <span className="font-medium text-primaria">Fazer o teste ‚Üí</span>
+            <span className="font-medium text-primaria">Fazer o teste ?</span>
           </Link>
         </div>
       </section>
@@ -271,8 +271,8 @@ export default function Home() {
             A trilha de aulas
           </h2>
           <p className="mt-4 max-w-[68ch] text-lg leading-relaxed text-texto-secundario">
-            Do pr√©-c√°lculo ao cora√ß√£o do c√°lculo 1, uma aula de cada vez ‚Äî
-            cada uma com exemplo resolvido, exerc√≠cios com gabarito e
+            Do prÈ-c·lculo ao coraÁ„o do c·lculo 1, uma aula de cada vez ó
+            cada uma com exemplo resolvido, exercÌcios com gabarito e
             atividades interativas.
           </p>
           <ol className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -302,7 +302,7 @@ export default function Home() {
                     {lesson.formula}
                   </span>
                   <span className="mt-2 font-medium text-primaria">
-                    Come√ßar a aula ‚Üí
+                    ComeÁar a aula ?
                   </span>
                 </Link>
                 </Revelar>
@@ -319,7 +319,7 @@ export default function Home() {
             id="comecar"
             className="text-3xl font-bold tracking-tight text-texto"
           >
-            Por onde come√ßar
+            Por onde comeÁar
           </h2>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {highlights.map((item) => (
@@ -338,14 +338,14 @@ export default function Home() {
                     rel="noopener noreferrer"
                     className="mt-5 inline-flex min-h-12 items-center font-medium text-primaria hover:underline"
                   >
-                    {item.action} ‚Üí
+                    {item.action} ?
                   </a>
                 ) : (
                   <Link
                     href={item.href}
                     className="mt-5 inline-flex min-h-12 items-center font-medium text-primaria hover:underline"
                   >
-                    {item.action} ‚Üí
+                    {item.action} ?
                   </Link>
                 )}
               </article>
