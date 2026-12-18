@@ -12,7 +12,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/aprender/exponencial-e-logaritmo",
     "/aprender/exponencial-e-logaritmo/atividades",
     "/aprender/exponencial-e-logaritmo/exercicios",
-    "/aprender/limites",
+    "/aprender/trigonometria",
+  "/aprender/trigonometria/atividades",
+  "/aprender/trigonometria/exercicios",
+  "/aprender/limites",
     "/aprender/limites/atividades",
     "/aprender/limites/exercicios",
     "/aprender/continuidade",
@@ -32,7 +35,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/aprender/funcao-afim-e-quadratica/exercicios",
     "/aprender/laboratorio",
     "/aprender/diagnostico",
-    "/suporte",
+    "/aprender/aplicacoes-da-integral",
+  "/aprender/aplicacoes-da-integral/atividades",
+  "/aprender/aplicacoes-da-integral/exercicios",
+  "/suporte",
   ];
   return routes.map((route) => ({
     url: `${BASE_URL}${route}`,

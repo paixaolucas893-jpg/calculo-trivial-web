@@ -61,7 +61,7 @@ export default function AprenderPage() {
             Não sabe por onde começar?
           </span>
           <span className="mt-1 block text-texto-secundario">
-            Faça o teste diagnóstico de 16 questões e descubra seu ponto de
+            Faça o teste diagnóstico de 20 questões e descubra seu ponto de
             partida na trilha.
           </span>
         </span>
@@ -109,7 +109,7 @@ export default function AprenderPage() {
           className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
         >
           <div>
-            <p className="text-4xl font-bold text-ciano">f(x) = 2x + 1</p>
+            <p className="text-4xl font-bold text-destaque">f(x) = 2x + 1</p>
             <p className="mt-3 text-texto-claro-secundario">
               Entra um número, sai outro — sempre pela mesma regra.
             </p>
@@ -158,7 +158,7 @@ export default function AprenderPage() {
           className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
         >
           <div>
-            <p className="text-4xl font-bold text-ciano">lim (x → 1) f(x) = 2</p>
+            <p className="text-4xl font-bold text-destaque">lim (x → 1) f(x) = 2</p>
             <p className="mt-3 text-texto-claro-secundario">
               Chegar perto já conta — nem precisa chegar.
             </p>
@@ -206,7 +206,7 @@ export default function AprenderPage() {
           className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
         >
           <div>
-            <p className="text-4xl font-bold text-ciano">lim = f(a)</p>
+            <p className="text-4xl font-bold text-destaque">lim = f(a)</p>
             <p className="mt-3 text-texto-claro-secundario">
               Para onde a função vai é onde ela está.
             </p>
@@ -254,7 +254,7 @@ export default function AprenderPage() {
           className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
         >
           <div>
-            <p className="text-4xl font-bold text-ciano">f&apos;(x) = 2x</p>
+            <p className="text-4xl font-bold text-destaque">f&apos;(x) = 2x</p>
             <p className="mt-3 text-texto-claro-secundario">
               A inclinação da tangente, em cada ponto.
             </p>
@@ -302,7 +302,7 @@ export default function AprenderPage() {
           className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
         >
           <div>
-            <p className="text-4xl font-bold text-ciano">∫ x² dx = x³/3 + C</p>
+            <p className="text-4xl font-bold text-destaque">∫ x² dx = x³/3 + C</p>
             <p className="mt-3 text-texto-claro-secundario">
               A antiderivada, com o famoso + C.
             </p>
@@ -349,10 +349,53 @@ export default function AprenderPage() {
           className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
         >
           <div>
-            <p className="text-4xl font-bold text-ciano">f′(x) = 0</p>
+            <p className="text-4xl font-bold text-destaque">f′(x) = 0</p>
             <p className="mt-3 text-texto-claro-secundario">
               Onde a tangente fica horizontal: máximo ou mínimo.
             </p>
+          </div>
+        </div>
+      </article>
+
+        <article className="mt-10 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p className="text-sm font-medium uppercase tracking-wide text-primaria">
+            Aula 7 · Cálculo
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-texto">
+            Aplicações da integral: somar para medir
+          </h2>
+          <p className="mt-4 leading-relaxed text-texto-secundario">Área entre curvas, volume de sólido de revolução e valor médio: a integral medindo o mundo.</p>
+          <ul className="mt-5 space-y-2 text-texto-secundario">
+            <li>✓ Área entre curvas e volume com π∫f(x)²dx</li>
+            <li>✓ Exemplo resolvido de lucro máximo</li>
+            <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
+          </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="aplicacoes-da-integral" />
+          </p>
+          <Link
+            href="/aprender/aplicacoes-da-integral"
+            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
+          >
+            Começar a aula
+          </Link>
+          <Link
+            href="/aprender/aplicacoes-da-integral/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
+          </Link>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
+        >
+          <div>
+            <p className="text-4xl font-bold text-destaque">V = π∫f(x)²dx</p>
+            <p className="mt-3 text-texto-claro-secundario">Fatias que viram discos.</p>
           </div>
         </div>
       </article>
@@ -397,7 +440,7 @@ export default function AprenderPage() {
           className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
         >
           <div>
-            <p className="text-4xl font-bold text-ciano">f(x) = ax² + bx + c</p>
+            <p className="text-4xl font-bold text-destaque">f(x) = ax² + bx + c</p>
             <p className="mt-3 text-texto-claro-secundario">
               A parábola, com raízes e vértice.
             </p>
@@ -445,10 +488,53 @@ export default function AprenderPage() {
           className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
         >
           <div>
-            <p className="text-4xl font-bold text-ciano">log₂ 8 = 3</p>
+            <p className="text-4xl font-bold text-destaque">log₂ 8 = 3</p>
             <p className="mt-3 text-texto-claro-secundario">
               Porque 2³ = 8. Logaritmo é o expoente.
             </p>
+          </div>
+        </div>
+      </article>
+
+        <article className="mt-10 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p className="text-sm font-medium uppercase tracking-wide text-primaria">
+            Pré-cálculo · Complemento
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-texto">
+            Trigonometria: a matemática das ondas
+          </h2>
+          <p className="mt-4 leading-relaxed text-texto-secundario">Seno, cosseno e tangente no círculo trigonométrico, ângulos notáveis e a identidade sen²x + cos²x = 1.</p>
+          <ul className="mt-5 space-y-2 text-texto-secundario">
+            <li>✓ Ângulos notáveis e radianos sem mistério</li>
+            <li>✓ Exemplo resolvido com gráfico</li>
+            <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
+          </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="trigonometria" />
+          </p>
+          <Link
+            href="/aprender/trigonometria"
+            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
+          >
+            Começar a aula
+          </Link>
+          <Link
+            href="/aprender/trigonometria/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
+          </Link>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
+        >
+          <div>
+            <p className="text-4xl font-bold text-destaque">sen 30° = 1/2</p>
+            <p className="mt-3 text-texto-claro-secundario">O menor dos ângulos notáveis.</p>
           </div>
         </div>
       </article>

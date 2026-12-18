@@ -2,11 +2,13 @@
   | "funcoes"
   | "funcao-afim-e-quadratica"
   | "exponencial-e-logaritmo"
+  | "trigonometria"
   | "limites"
   | "continuidade"
   | "derivadas"
   | "integrais"
-  | "aplicacoes-da-derivada";
+  | "aplicacoes-da-derivada"
+  | "aplicacoes-da-integral";
 
 export const TRILHA: { id: AulaId; titulo: string; href: string }[] = [
   { id: "funcoes", titulo: "Funções", href: "/aprender/funcoes" },
@@ -20,6 +22,11 @@ export const TRILHA: { id: AulaId; titulo: string; href: string }[] = [
     titulo: "Exponencial e logaritmo",
     href: "/aprender/exponencial-e-logaritmo",
   },
+  {
+    id: "trigonometria",
+    titulo: "Trigonometria",
+    href: "/aprender/trigonometria",
+  },
   { id: "limites", titulo: "Limites", href: "/aprender/limites" },
   {
     id: "continuidade",
@@ -32,6 +39,11 @@ export const TRILHA: { id: AulaId; titulo: string; href: string }[] = [
     id: "aplicacoes-da-derivada",
     titulo: "Aplicações da derivada",
     href: "/aprender/aplicacoes-da-derivada",
+  },
+  {
+    id: "aplicacoes-da-integral",
+    titulo: "Aplicações da integral",
+    href: "/aprender/aplicacoes-da-integral",
   },
 ];
 

@@ -109,8 +109,8 @@ function Contador({ alvo, sufixo = "" }: { alvo: number; sufixo?: string }) {
 
 export function Contadores() {
   const itens = [
-    { alvo: 8, sufixo: "", rotulo: "aulas na trilha" },
-    { alvo: 240, sufixo: "", rotulo: "questões no banco" },
+    { alvo: 10, sufixo: "", rotulo: "aulas na trilha" },
+    { alvo: 300, sufixo: "", rotulo: "questões no banco" },
     { alvo: 80, sufixo: "%", rotulo: "pra desbloquear a próxima" },
   ];
   return (

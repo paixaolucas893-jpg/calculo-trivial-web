@@ -7,7 +7,9 @@ import {
   BANCO_CONTINUIDADE,
   BANCO_DERIVADAS,
   BANCO_EXPONENCIAL_LOGARITMO,
+  BANCO_TRIGONOMETRIA,
   BANCO_APLICACOES_DERIVADA,
+  BANCO_APLICACOES_INTEGRAL,
   BANCO_FUNCOES,
   BANCO_INTEGRAIS,
   BANCO_LIMITES,
@@ -20,7 +22,9 @@ const BANCOS: Record<AulaId, Questao[]> = {
   funcoes: BANCO_FUNCOES,
   "funcao-afim-e-quadratica": BANCO_AFIM_QUADRATICA,
   "exponencial-e-logaritmo": BANCO_EXPONENCIAL_LOGARITMO,
+  trigonometria: BANCO_TRIGONOMETRIA,
   "aplicacoes-da-derivada": BANCO_APLICACOES_DERIVADA,
+  "aplicacoes-da-integral": BANCO_APLICACOES_INTEGRAL,
   limites: BANCO_LIMITES,
   continuidade: BANCO_CONTINUIDADE,
   derivadas: BANCO_DERIVADAS,
@@ -117,7 +121,7 @@ export default function RevisaoErros() {
                               );
                             }
                           }}
-                          className="h-5 w-5 accent-[#2563eb]"
+                          className="h-5 w-5 accent-[#4f46e5]"
                         />
                         {opcao}
                       </label>
