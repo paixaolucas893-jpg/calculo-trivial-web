@@ -185,7 +185,7 @@ export default function Home() {
           <span className="anim-float absolute bottom-32 left-[4%] text-3xl font-bold text-destaque/40 [animation-delay:0.5s]">∞</span>
           <span className="anim-float absolute left-[42%] top-8 text-2xl font-bold text-destaque/40 [animation-delay:1.5s]">Σ</span>
         </div>
-        <div className="relative mx-auto grid max-w-[1120px] items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-24">
+        <div className="relative mx-auto grid max-w-[1280px] items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-24">
           <div className="anim-fade-up">
             <p className="font-medium uppercase tracking-[0.18em] text-destaque">
               Matemática no navegador e no Android
@@ -226,7 +226,7 @@ export default function Home() {
 
 
       <section aria-label="Laboratório e teste diagnóstico" className="bg-fundo">
-        <div className="mx-auto max-w-[1120px] px-4 pb-14 sm:px-6 lg:pb-20">
+        <div className="mx-auto max-w-[1280px] px-4 pb-14 sm:px-6 lg:pb-20">
           <Link
             href="/aprender/laboratorio"
             className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-profundo p-6 text-texto-claro transition-transform hover:-translate-y-0.5"
@@ -260,7 +260,7 @@ export default function Home() {
         </div>
       </section>
       <section aria-labelledby="trilha" className="bg-superficie">
-        <div className="mx-auto max-w-[1120px] px-4 py-14 sm:px-6 lg:py-20">
+        <div className="mx-auto max-w-[1280px] px-4 py-14 sm:px-6 lg:py-20">
           <div className="mb-10 empty:mb-0">
             <PainelProgresso />
           </div>
@@ -314,7 +314,7 @@ export default function Home() {
 
 
       <section aria-labelledby="comecar" className="bg-fundo">
-        <div className="mx-auto max-w-[1120px] px-4 py-14 sm:px-6 lg:py-20">
+        <div className="mx-auto max-w-[1280px] px-4 py-14 sm:px-6 lg:py-20">
           <h2
             id="comecar"
             className="text-3xl font-bold tracking-tight text-texto"

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function AtividadesPage() {
   return (
     <ProtecaoAula aulaId="funcoes">
-    <div className="mx-auto max-w-[1120px] px-4 py-12 sm:px-6 lg:py-16">
+    <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6 lg:py-16">
       <nav aria-label="Você está aqui" className="text-sm text-texto-secundario">
         <Link href="/aprender" className="font-medium text-primaria hover:underline">Aprender</Link>{" "}
         <span aria-hidden="true">›</span>{" "}

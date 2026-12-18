@@ -22,7 +22,7 @@ export default function ProtecaoAula({
 
   if (!carregado) {
     return (
-      <div className="mx-auto max-w-[1120px] px-4 py-16 sm:px-6" aria-busy="true">
+      <div className="mx-auto max-w-[1280px] px-4 py-16 sm:px-6" aria-busy="true">
         <p className="text-texto-secundario">Carregando seu progresso…</p>
       </div>
     );
@@ -31,7 +31,7 @@ export default function ProtecaoAula({
   if (!desbloqueada) {
     const anterior = aulaAnterior(aulaId);
     return (
-      <div className="mx-auto max-w-[1120px] px-4 py-16 sm:px-6">
+      <div className="mx-auto max-w-[1280px] px-4 py-16 sm:px-6">
         <div className="max-w-[68ch] rounded-2xl border border-borda bg-superficie p-6 sm:p-8">
           <p className="text-4xl" aria-hidden="true">
             🔒

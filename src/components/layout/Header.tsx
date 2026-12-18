@@ -12,7 +12,7 @@ const navItems = [
 export default function Header() {
   return (
     <header className="border-b border-borda bg-superficie/95 backdrop-blur">
-      <div className="mx-auto flex max-w-[1120px] flex-wrap items-center gap-x-4 px-4 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-x-4 px-4 py-3 sm:px-6">
         <Link
           href="/"
           className="flex min-h-12 items-center gap-2.5 text-lg font-bold tracking-tight text-texto"

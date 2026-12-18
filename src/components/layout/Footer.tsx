@@ -6,7 +6,7 @@ const GOOGLE_PLAY_URL =
 export default function Footer() {
   return (
     <footer className="bg-profundo text-texto-claro">
-      <div className="mx-auto grid max-w-[1120px] gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div className="mx-auto grid max-w-[1280px] gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <p className="text-lg font-bold">Cálculo Trivial</p>
           <p className="mt-2 max-w-sm leading-relaxed text-texto-claro-secundario">
@@ -80,7 +80,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto max-w-[1120px] px-4 py-5 text-sm text-texto-claro-secundario sm:px-6">
+        <div className="mx-auto max-w-[1280px] px-4 py-5 text-sm text-texto-claro-secundario sm:px-6">
           © Cálculo Trivial. Todos os direitos reservados.
         </div>
       </div>
