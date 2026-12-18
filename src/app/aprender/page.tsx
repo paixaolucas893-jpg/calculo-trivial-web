@@ -61,7 +61,7 @@ export default function AprenderPage() {
             Não sabe por onde começar?
           </span>
           <span className="mt-1 block text-texto-secundario">
-            Faça o teste diagnóstico de 12 questões e descubra seu ponto de
+            Faça o teste diagnóstico de 14 questões e descubra seu ponto de
             partida na trilha.
           </span>
         </span>
@@ -357,6 +357,55 @@ export default function AprenderPage() {
           </div>
         </div>
       </article>
+
+      <article className="mt-10 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p className="text-sm font-medium uppercase tracking-wide text-primaria">
+            Pré-cálculo · Complemento
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-texto">
+            Exponencial e logaritmo: crescimento que acelera
+          </h2>
+          <p className="mt-4 leading-relaxed text-texto-secundario">
+            A função a^x, o logaritmo como expoente e as propriedades que
+            transformam produto em soma.
+          </p>
+          <ul className="mt-5 space-y-2 text-texto-secundario">
+            <li>✓ Crescimento e decaimento exponencial</li>
+            <li>✓ Exemplo resolvido com gráfico</li>
+            <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
+          </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="exponencial-e-logaritmo" />
+          </p>
+          <Link
+            href="/aprender/exponencial-e-logaritmo"
+            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
+          >
+            Começar a aula
+          </Link>
+          <Link
+            href="/aprender/exponencial-e-logaritmo/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
+          </Link>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
+        >
+          <div>
+            <p className="text-4xl font-bold text-ciano">log₂ 8 = 3</p>
+            <p className="mt-3 text-texto-claro-secundario">
+              Porque 2³ = 8. Logaritmo é o expoente.
+            </p>
+          </div>
+        </div>
+      </article>
+
 
       <div className="mt-10 rounded-2xl border border-borda bg-superficie p-6 sm:p-8">
         <h2 className="text-2xl font-bold tracking-tight text-texto">

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -6,6 +6,7 @@ import {
   BANCO_AFIM_QUADRATICA,
   BANCO_CONTINUIDADE,
   BANCO_DERIVADAS,
+  BANCO_EXPONENCIAL_LOGARITMO,
   BANCO_FUNCOES,
   BANCO_INTEGRAIS,
   BANCO_LIMITES,
@@ -17,6 +18,7 @@ import { useProgresso, useProgressoCarregado } from "./useProgresso";
 const BANCOS: Record<AulaId, Questao[]> = {
   funcoes: BANCO_FUNCOES,
   "funcao-afim-e-quadratica": BANCO_AFIM_QUADRATICA,
+  "exponencial-e-logaritmo": BANCO_EXPONENCIAL_LOGARITMO,
   limites: BANCO_LIMITES,
   continuidade: BANCO_CONTINUIDADE,
   derivadas: BANCO_DERIVADAS,

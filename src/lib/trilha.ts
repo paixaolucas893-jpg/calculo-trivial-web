@@ -1,6 +1,7 @@
-export type AulaId =
+﻿export type AulaId =
   | "funcoes"
   | "funcao-afim-e-quadratica"
+  | "exponencial-e-logaritmo"
   | "limites"
   | "continuidade"
   | "derivadas"
@@ -12,6 +13,11 @@ export const TRILHA: { id: AulaId; titulo: string; href: string }[] = [
     id: "funcao-afim-e-quadratica",
     titulo: "Função afim e quadrática",
     href: "/aprender/funcao-afim-e-quadratica",
+  },
+  {
+    id: "exponencial-e-logaritmo",
+    titulo: "Exponencial e logaritmo",
+    href: "/aprender/exponencial-e-logaritmo",
   },
   { id: "limites", titulo: "Limites", href: "/aprender/limites" },
   {

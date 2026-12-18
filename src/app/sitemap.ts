@@ -1,4 +1,4 @@
-import type { MetadataRoute } from "next";
+﻿import type { MetadataRoute } from "next";
 
 const BASE_URL = "https://calculo-trivial-web.vercel.app";
 
@@ -9,6 +9,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/aprender/funcoes",
     "/aprender/funcoes/atividades",
     "/aprender/funcoes/exercicios",
+    "/aprender/exponencial-e-logaritmo",
+    "/aprender/exponencial-e-logaritmo/atividades",
+    "/aprender/exponencial-e-logaritmo/exercicios",
     "/aprender/limites",
     "/aprender/limites/atividades",
     "/aprender/limites/exercicios",

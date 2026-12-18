@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
@@ -8,6 +8,8 @@ const ITENS = [
   { titulo: "Exercícios de Funções", href: "/aprender/funcoes/exercicios", tags: "exercicios funcoes gabarito" },
   { titulo: "Função afim e quadrática", href: "/aprender/funcao-afim-e-quadratica", tags: "reta parabola vertice raizes inclinacao" },
   { titulo: "Exercícios de função afim e quadrática", href: "/aprender/funcao-afim-e-quadratica/exercicios", tags: "exercicios afim quadratica gabarito" },
+  { titulo: "Exponencial e logaritmo", href: "/aprender/exponencial-e-logaritmo", tags: "exponencial logaritmo log crescimento" },
+  { titulo: "Exercícios de exponencial e logaritmo", href: "/aprender/exponencial-e-logaritmo/exercicios", tags: "exercicios exponencial logaritmo gabarito" },
   { titulo: "Limites", href: "/aprender/limites", tags: "limite aproximacao laterais fatoracao" },
   { titulo: "Exercícios de Limites", href: "/aprender/limites/exercicios", tags: "exercicios limites gabarito" },
   { titulo: "Continuidade", href: "/aprender/continuidade", tags: "continuidade buraco salto assintota" },

@@ -2183,3 +2183,36 @@ export const BANCO_INTEGRAIS: Questao[] = [
     "explanation": "Integral da velocidade é a variação da posição."
   }
 ];
+
+export const BANCO_EXPONENCIAL_LOGARITMO: Questao[] = [
+  { id: "explog-1", prompt: "Se f(x) = 2^x, quanto vale f(3)?", options: ["6", "8", "9", "4"], answer: 1, explanation: "2^3 = 8: multiplicar 2 por ele mesmo 3 vezes." },
+  { id: "explog-2", prompt: "Se f(x) = 2^x, quanto vale f(4)?", options: ["8", "16", "16", "8"], answer: 1, explanation: "2^4 = 16: multiplicar 2 por ele mesmo 4 vezes." },
+  { id: "explog-3", prompt: "Se f(x) = 2^x, quanto vale f(5)?", options: ["10", "32", "25", "16"], answer: 1, explanation: "2^5 = 32: multiplicar 2 por ele mesmo 5 vezes." },
+  { id: "explog-4", prompt: "Se f(x) = 2^x, quanto vale f(6)?", options: ["12", "64", "36", "32"], answer: 1, explanation: "2^6 = 64: multiplicar 2 por ele mesmo 6 vezes." },
+  { id: "explog-5", prompt: "log₂ 8 vale…", options: ["2", "4", "3", "4"], answer: 2, explanation: "Logaritmo é o expoente: 2^3 = 8, logo log₂ 8 = 3." },
+  { id: "explog-6", prompt: "log₂ 16 vale…", options: ["3", "5", "4", "8"], answer: 2, explanation: "Logaritmo é o expoente: 2^4 = 16, logo log₂ 16 = 4." },
+  { id: "explog-7", prompt: "log₂ 32 vale…", options: ["4", "6", "5", "16"], answer: 2, explanation: "Logaritmo é o expoente: 2^5 = 32, logo log₂ 32 = 5." },
+  { id: "explog-8", prompt: "log₂ 64 vale…", options: ["5", "7", "6", "32"], answer: 2, explanation: "Logaritmo é o expoente: 2^6 = 64, logo log₂ 64 = 6." },
+  { id: "explog-9", prompt: "Se f(x) = 3^x, f(0) vale…", options: ["0", "3", "1", "9"], answer: 2, explanation: "Qualquer base (não nula) elevada a 0 vale 1." },
+  { id: "explog-10", prompt: "log₁₀ 1000 vale…", options: ["2", "3", "10", "100"], answer: 1, explanation: "10³ = 1000, então o expoente é 3." },
+  { id: "explog-11", prompt: "A função f(x) = 2^x é…", options: ["decrescente", "constante", "crescente", "parábola"], answer: 2, explanation: "Base maior que 1: quanto maior x, maior 2^x." },
+  { id: "explog-12", prompt: "A função f(x) = (1/2)^x é…", options: ["crescente", "decrescente", "constante", "reta"], answer: 1, explanation: "Base entre 0 e 1: os valores diminuem quando x cresce." },
+  { id: "explog-13", prompt: "log₂ 1 vale…", options: ["1", "2", "0", "não existe"], answer: 2, explanation: "2⁰ = 1, então o expoente é 0." },
+  { id: "explog-14", prompt: "Se 2^x = 32, então x vale…", options: ["4", "5", "6", "16"], answer: 1, explanation: "32 = 2⁵, logo x = 5." },
+  { id: "explog-15", prompt: "Se 3^x = 81, então x vale…", options: ["3", "4", "9", "27"], answer: 1, explanation: "81 = 3⁴, logo x = 4." },
+  { id: "explog-16", prompt: "ln e vale… (ln é log na base e)", options: ["0", "e", "1", "10"], answer: 2, explanation: "e¹ = e, então o expoente é 1." },
+  { id: "explog-17", prompt: "log (a·b) é igual a…", options: ["log a · log b", "log a + log b", "log a − log b", "log(a+b)"], answer: 1, explanation: "Logaritmo transforma produto em soma." },
+  { id: "explog-18", prompt: "log (a/b) é igual a…", options: ["log a / log b", "log a + log b", "log a − log b", "log(a−b)"], answer: 2, explanation: "Logaritmo transforma divisão em subtração." },
+  { id: "explog-19", prompt: "log (a²) é igual a…", options: ["2·log a", "(log a)²", "log a + 2", "log 2a"], answer: 0, explanation: "O expoente desce multiplicando: log(a²) = 2·log a." },
+  { id: "explog-20", prompt: "O gráfico de f(x) = 2^x nunca toca…", options: ["o eixo y", "o eixo x", "a origem", "a reta y = 1"], answer: 1, explanation: "2^x é sempre positivo: aproxima-se do eixo x, mas nunca chega a zero." },
+  { id: "explog-21", prompt: "Uma população dobra a cada ano. Isso é crescimento…", options: ["linear", "quadrático", "exponencial", "constante"], answer: 2, explanation: "Multiplicar pelo mesmo fator a cada período é crescimento exponencial." },
+  { id: "explog-22", prompt: "Se f(x) = 5·2^x, f(2) vale…", options: ["10", "20", "40", "25"], answer: 1, explanation: "f(2) = 5·2² = 5·4 = 20." },
+  { id: "explog-23", prompt: "log₃ 27 vale…", options: ["2", "3", "9", "4"], answer: 1, explanation: "3³ = 27, expoente 3." },
+  { id: "explog-24", prompt: "Se log₂ x = 4, então x vale…", options: ["8", "12", "16", "2"], answer: 2, explanation: "x = 2⁴ = 16." },
+  { id: "explog-25", prompt: "A inversa da função exponencial é a função…", options: ["quadrática", "logarítmica", "afim", "seno"], answer: 1, explanation: "Exponencial e logaritmo desfazem um ao outro." },
+  { id: "explog-26", prompt: "2^(−1) vale…", options: ["−2", "1/2", "2", "−1/2"], answer: 1, explanation: "Expoente negativo inverte: 2^(−1) = 1/2." },
+  { id: "explog-27", prompt: "Se f(x) = 10^x, f(2) vale…", options: ["20", "100", "1000", "12"], answer: 1, explanation: "10² = 100." },
+  { id: "explog-28", prompt: "log₁₀ 0,01 vale…", options: ["2", "−2", "0,1", "−1"], answer: 1, explanation: "10^(−2) = 0,01, expoente −2." },
+  { id: "explog-29", prompt: "Se f(x) = 2^x, f(1) vale…", options: ["1", "2", "4", "0"], answer: 1, explanation: "2¹ = 2." },
+  { id: "explog-30", prompt: "log₅ 25 vale…", options: ["5", "2", "25", "3"], answer: 1, explanation: "5² = 25, expoente 2." },
+];

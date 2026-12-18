@@ -5,7 +5,7 @@ import Diagnostico from "@/components/diagnostico/Diagnostico";
 export const metadata: Metadata = {
   title: "Teste diagnóstico: por onde começar na trilha",
   description:
-    "Responda 12 questões rápidas, duas de cada aula, e descubra seu ponto de partida na trilha do Cálculo Trivial — do pré-cálculo às integrais.",
+    "Responda 14 questões rápidas, duas de cada aula, e descubra seu ponto de partida na trilha do Cálculo Trivial — do pré-cálculo às integrais.",
 };
 
 export default function DiagnosticoPage() {
@@ -26,7 +26,7 @@ export default function DiagnosticoPage() {
           Por onde você deve começar?
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-texto-secundario">
-          Doze questões rápidas, duas de cada aula da trilha. Sem gabarito na
+          Quatorze questões rápidas, duas de cada aula da trilha. Sem gabarito na
           hora: no fim, a gente indica seu ponto de partida e você pode
           desbloquear as aulas que já domina.
         </p>
