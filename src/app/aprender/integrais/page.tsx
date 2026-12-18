@@ -90,7 +90,7 @@ function AreaGraph() {
         <polygon points="140,340 149,340 158,338 167,336 176,334 185,330 194,326 203,320 212,314 221,308 230,300 239,292 248,282 257,272 266,262 275,250 284,238 293,224 302,210 311,196 320,180 320,340" fill="#06b6d4" opacity="0.25" />
         <line x1="20" y1="340" x2="540" y2="340" stroke="#475467" strokeWidth="1.5" />
         <line x1="140" y1="20" x2="140" y2="400" stroke="#475467" strokeWidth="1.5" />
-        <polyline points="50,300 59,308 68,314 77,320 86,326 95,330 104,334 113,336 122,338 131,340 140,340 149,340 158,338 167,336 176,334 185,330 194,326 203,320 212,314 221,308 230,300 239,292 248,282 257,272 266,262 275,250 284,238 293,224 302,210 311,196 320,180 329,164 338,146" fill="none" stroke="#2563eb" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
+        <polyline points="50,300 59,308 68,314 77,320 86,326 95,330 104,334 113,336 122,338 131,340 140,340 149,340 158,338 167,336 176,334 185,330 194,326 203,320 212,314 221,308 230,300 239,292 248,282 257,272 266,262 275,250 284,238 293,224 302,210 311,196 320,180 329,164 338,146" fill="none" stroke="#4f46e5" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
         <line x1="320" y1="180" x2="320" y2="340" stroke="#b42318" strokeWidth="2" strokeDasharray="6 5" />
         <text x="520" y="330" fill="#475467" fontSize="18" fontStyle="italic">
           x
@@ -98,7 +98,7 @@ function AreaGraph() {
         <text x="152" y="36" fill="#475467" fontSize="18" fontStyle="italic">
           y
         </text>
-        <text x="60" y="160" fill="#2563eb" fontSize="20" fontWeight="bold">
+        <text x="60" y="160" fill="#4f46e5" fontSize="20" fontWeight="bold">
           f(x) = x²
         </text>
         <text x="215" y="318" fill="#0e7490" fontSize="17" fontWeight="bold">

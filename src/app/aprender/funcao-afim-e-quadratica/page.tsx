@@ -87,7 +87,7 @@ function ParabolaGraph() {
         <rect width="560" height="420" fill="url(#grade-afim-quadratica)" />
         <line x1="20" y1="300" x2="540" y2="300" stroke="#475467" strokeWidth="1.5" />
         <line x1="140" y1="20" x2="140" y2="400" stroke="#475467" strokeWidth="1.5" />
-        <polyline points="105,116 112,133 119,150 126,166 133,181 140,195 147,209 154,222 161,234 168,245 175,256 182,266 189,276 196,285 203,293 210,300 217,307 224,313 231,318 238,322 245,326 252,329 259,332 266,334 273,335 280,335 287,335 294,334 301,332 308,329 315,326 322,322 329,318 336,313 343,307 350,300 357,293 364,285 371,276 378,266 385,256 392,245 399,234 406,222 413,209 420,195 427,181 434,166 441,150 448,133 455,116" fill="none" stroke="#2563eb" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
+        <polyline points="105,116 112,133 119,150 126,166 133,181 140,195 147,209 154,222 161,234 168,245 175,256 182,266 189,276 196,285 203,293 210,300 217,307 224,313 231,318 238,322 245,326 252,329 259,332 266,334 273,335 280,335 287,335 294,334 301,332 308,329 315,326 322,322 329,318 336,313 343,307 350,300 357,293 364,285 371,276 378,266 385,256 392,245 399,234 406,222 413,209 420,195 427,181 434,166 441,150 448,133 455,116" fill="none" stroke="#4f46e5" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
         <circle cx="210" cy="300" r="6" fill="#b42318" stroke="#ffffff" strokeWidth="2" className="anim-pop" style={{ animationDelay: "0.7s" }} />
         <circle cx="350" cy="300" r="6" fill="#b42318" stroke="#ffffff" strokeWidth="2" className="anim-pop" style={{ animationDelay: "0.9s" }} />
         <circle cx="280" cy="335" r="7" fill="#06b6d4" stroke="#ffffff" strokeWidth="2" className="anim-pop" style={{ animationDelay: "1.1s" }} />
@@ -97,7 +97,7 @@ function ParabolaGraph() {
         <text x="152" y="36" fill="#475467" fontSize="18" fontStyle="italic">
           y
         </text>
-        <text x="60" y="100" fill="#2563eb" fontSize="20" fontWeight="bold">
+        <text x="60" y="100" fill="#4f46e5" fontSize="20" fontWeight="bold">
           f(x) = x² − 4x + 3
         </text>
         <text x="196" y="282" fill="#b42318" fontSize="16" fontWeight="bold">

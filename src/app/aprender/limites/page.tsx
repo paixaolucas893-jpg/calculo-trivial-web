@@ -108,7 +108,7 @@ function LimitGraph() {
         <rect width="560" height="420" fill="url(#grade-limites)" />
         <line x1="20" y1="340" x2="540" y2="340" stroke="#475467" strokeWidth="1.5" />
         <line x1="140" y1="20" x2="140" y2="400" stroke="#475467" strokeWidth="1.5" />
-        <line x1="50" y1="340" x2="410" y2="180" stroke="#2563eb" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
+        <line x1="50" y1="340" x2="410" y2="180" stroke="#4f46e5" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
         {graphPoints.map((point, index) => (
           <circle
             key={point.cx}
@@ -129,7 +129,7 @@ function LimitGraph() {
         <text x="152" y="36" fill="#475467" fontSize="18" fontStyle="italic">
           y
         </text>
-        <text x="330" y="160" fill="#2563eb" fontSize="20" fontWeight="bold">
+        <text x="330" y="160" fill="#4f46e5" fontSize="20" fontWeight="bold">
           f(x) = (x² − 1)/(x − 1)
         </text>
         <text x="248" y="252" fill="#b42318" fontSize="17" fontWeight="bold">

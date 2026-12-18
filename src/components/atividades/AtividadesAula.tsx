@@ -145,7 +145,7 @@ export default function AtividadesAula({
                               prev.map((s, i) => (i === qi ? oi : s)),
                             )
                           }
-                          className="h-5 w-5 accent-[#2563eb]"
+                          className="h-5 w-5 accent-[#4f46e5]"
                         />
                         {option}
                       </label>

@@ -36,7 +36,7 @@ export default function PainelProgresso() {
     >
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="font-medium uppercase tracking-[0.18em] text-ciano">
+          <p className="font-medium uppercase tracking-[0.18em] text-destaque">
             Seu progresso
           </p>
           <p className="mt-2 text-2xl font-bold">
@@ -51,7 +51,7 @@ export default function PainelProgresso() {
             Continuar: {proxima.titulo} →
           </Link>
         ) : (
-          <p className="font-medium text-ciano">Trilha completa. Parabéns!</p>
+          <p className="font-medium text-destaque">Trilha completa. Parabéns!</p>
         )}
       </div>
       <div
@@ -63,7 +63,7 @@ export default function PainelProgresso() {
         aria-label={`${percentual}% da trilha concluída`}
       >
         <div
-          className="h-full rounded-full bg-ciano transition-all"
+          className="h-full rounded-full bg-destaque transition-all"
           style={{ width: `${percentual}%` }}
         />
       </div>
@@ -73,7 +73,7 @@ export default function PainelProgresso() {
           de erros.{" "}
           <Link
             href="/aprender/revisao"
-            className="font-medium text-ciano underline-offset-4 hover:underline"
+            className="font-medium text-destaque underline-offset-4 hover:underline"
           >
             Revisar meus erros →
           </Link>

@@ -58,7 +58,7 @@ function ExpGraph() {
         <path
           d="M 70 362 C 160 355, 230 340, 300 300 C 370 260, 430 180, 480 60"
           fill="none"
-          stroke="#2563eb"
+          stroke="#4f46e5"
           strokeWidth="4"
           className="anim-draw"
         />

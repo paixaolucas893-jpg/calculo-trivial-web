@@ -122,7 +122,7 @@ export default function LaboratorioGraficos() {
         step={passo}
         value={valor}
         onChange={(e) => set(Number(e.target.value))}
-        className="mt-2 w-full accent-[#2563eb]"
+        className="mt-2 w-full accent-[#4f46e5]"
         aria-label={rotulo}
       />
     </label>
@@ -164,7 +164,7 @@ export default function LaboratorioGraficos() {
               <line x1={0} y1={py(v)} x2={TAM} y2={py(v)} stroke="#d9e2ec" strokeWidth={v === 0 ? 2 : 1} />
             </g>
           ))}
-          <path d={caminho} fill="none" stroke="#2563eb" strokeWidth={3.5} strokeLinecap="round" />
+          <path d={caminho} fill="none" stroke="#4f46e5" strokeWidth={3.5} strokeLinecap="round" />
           {mostrarTangente && (
             <line
               x1={px(xPonto - 1.6)}
@@ -196,7 +196,7 @@ export default function LaboratorioGraficos() {
             type="checkbox"
             checked={mostrarTangente}
             onChange={(e) => setMostrarTangente(e.target.checked)}
-            className="h-5 w-5 accent-[#2563eb]"
+            className="h-5 w-5 accent-[#4f46e5]"
           />
           Mostrar reta tangente (derivada)
         </label>

@@ -59,7 +59,7 @@ function AplicacoesGraph() {
         <path
           d="M 70 340 C 150 200, 200 110, 260 130 C 320 150, 350 300, 410 300 C 460 300, 500 200, 520 110"
           fill="none"
-          stroke="#2563eb"
+          stroke="#4f46e5"
           strokeWidth="4"
           className="anim-draw"
         />

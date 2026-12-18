@@ -14,7 +14,7 @@ const highlights = [
   {
     title: "Aulas públicas, sem conta",
     description:
-      "Oito aulas gratuitas no navegador, do pré-cálculo às aplicações da derivada: gráfico, exemplo resolvido, exercícios com gabarito e atividades interativas.",
+      "Dez aulas gratuitas no navegador, do pré-cálculo às aplicações da derivada: gráfico, exemplo resolvido, exercícios com gabarito e atividades interativas.",
     href: "/aprender",
     action: "Ver as aulas",
   },
@@ -61,6 +61,14 @@ const trail = [
     href: "/aprender/exponencial-e-logaritmo",
   },
   {
+    step: "Pré-cálculo · Complemento",
+    title: "Trigonometria",
+    description: "Seno, cosseno e o círculo: a matemática das ondas.",
+    id: "trigonometria" as const,
+    formula: "sen²x + cos²x = 1",
+    href: "/aprender/trigonometria",
+  },
+  {
     step: "Aula 2 · Cálculo",
     title: "Limites",
     description: "Para onde a função está indo: aproximação, laterais e o buraco no gráfico.",
@@ -99,6 +107,14 @@ const trail = [
     id: "aplicacoes-da-derivada" as const,
     formula: "f′(x) = 0",
     href: "/aprender/aplicacoes-da-derivada",
+  },
+  {
+    step: "Aula 7 · Cálculo",
+    title: "Aplicações da integral",
+    description: "Área entre curvas, volume de revolução e valor médio.",
+    id: "aplicacoes-da-integral" as const,
+    formula: "V = π∫f(x)²dx",
+    href: "/aprender/aplicacoes-da-integral",
   },
 ];
 
@@ -140,7 +156,7 @@ function FunctionGraph() {
         <circle r="7" fill="#ffffff" stroke="#06b6d4" strokeWidth="3">
           <animateMotion dur="5s" repeatCount="indefinite" path="M 70 40 Q 260 640 450 40" />
         </circle>
-        <circle cx="260" cy="340" r="6" fill="#2563eb" stroke="#e6edf7" strokeWidth="2" />
+        <circle cx="260" cy="340" r="6" fill="#4f46e5" stroke="#e6edf7" strokeWidth="2" />
         <circle cx="340" cy="250" r="5" fill="#06b6d4" />
         <circle cx="180" cy="250" r="5" fill="#06b6d4" />
         <text x="478" y="330" fill="#a8b8cc" fontSize="18" fontStyle="italic">
@@ -163,20 +179,20 @@ export default function Home() {
     <>
       <section className="relative overflow-hidden bg-profundo text-texto-claro">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 select-none">
-          <span className="anim-float absolute right-[6%] top-10 text-6xl font-bold text-ciano/20">∫</span>
-          <span className="anim-float absolute right-[22%] top-32 text-3xl font-bold text-ciano/20 [animation-delay:1s]">π</span>
-          <span className="anim-float absolute bottom-14 right-[10%] text-4xl font-bold text-ciano/20 [animation-delay:2s]">√x</span>
-          <span className="anim-float absolute bottom-32 left-[4%] text-3xl font-bold text-ciano/15 [animation-delay:0.5s]">∞</span>
-          <span className="anim-float absolute left-[42%] top-8 text-2xl font-bold text-ciano/15 [animation-delay:1.5s]">Σ</span>
+          <span className="anim-float absolute right-[6%] top-10 text-6xl font-bold text-ciano/45">∫</span>
+          <span className="anim-float absolute right-[22%] top-32 text-3xl font-bold text-ciano/45 [animation-delay:1s]">π</span>
+          <span className="anim-float absolute bottom-14 right-[10%] text-4xl font-bold text-ciano/45 [animation-delay:2s]">√x</span>
+          <span className="anim-float absolute bottom-32 left-[4%] text-3xl font-bold text-destaque/40 [animation-delay:0.5s]">∞</span>
+          <span className="anim-float absolute left-[42%] top-8 text-2xl font-bold text-destaque/40 [animation-delay:1.5s]">Σ</span>
         </div>
         <div className="relative mx-auto grid max-w-[1120px] items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-24">
           <div className="anim-fade-up">
-            <p className="font-medium uppercase tracking-[0.18em] text-ciano">
+            <p className="font-medium uppercase tracking-[0.18em] text-destaque">
               Matemática no navegador e no Android
             </p>
             <h1 className="mt-5 text-[clamp(2.5rem,6vw,3.75rem)] font-bold leading-[1.08] tracking-tight">
               Domine o cálculo.{" "}
-              <span className="text-ciano">Evolua além.</span>
+              <span className="text-destaque">Evolua além.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-texto-claro-secundario">
               Conheça o aplicativo Cálculo Trivial e estude pela trilha de
@@ -235,7 +251,7 @@ export default function Home() {
                 Não sabe por onde começar?
               </span>
               <span className="mt-1 block text-texto-secundario">
-                Faça o teste diagnóstico de 16 questões e descubra seu ponto
+                Faça o teste diagnóstico de 20 questões e descubra seu ponto
                 de partida na trilha.
               </span>
             </span>

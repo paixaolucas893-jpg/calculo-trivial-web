@@ -92,8 +92,8 @@ function JumpGraph() {
         <rect width="560" height="420" fill="url(#grade-continuidade)" />
         <line x1="20" y1="340" x2="540" y2="340" stroke="#475467" strokeWidth="1.5" />
         <line x1="140" y1="20" x2="140" y2="400" stroke="#475467" strokeWidth="1.5" />
-        <line x1="50" y1="300" x2="230" y2="300" stroke="#2563eb" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
-        <line x1="230" y1="220" x2="455" y2="220" stroke="#2563eb" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
+        <line x1="50" y1="300" x2="230" y2="300" stroke="#4f46e5" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
+        <line x1="230" y1="220" x2="455" y2="220" stroke="#4f46e5" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
         <circle cx="230" cy="300" r="8" fill="#ffffff" stroke="#b42318" strokeWidth="3" className="anim-pop" style={{ animationDelay: "0.8s" }} />
         <circle cx="230" cy="220" r="7" fill="#06b6d4" stroke="#ffffff" strokeWidth="2" className="anim-pop" style={{ animationDelay: "1.2s" }} />
         <text x="520" y="330" fill="#475467" fontSize="18" fontStyle="italic">

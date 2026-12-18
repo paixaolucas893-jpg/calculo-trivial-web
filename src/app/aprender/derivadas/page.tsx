@@ -89,7 +89,7 @@ function TangentGraph() {
         <rect width="560" height="420" fill="url(#grade-derivadas)" />
         <line x1="20" y1="340" x2="540" y2="340" stroke="#475467" strokeWidth="1.5" />
         <line x1="280" y1="20" x2="280" y2="400" stroke="#475467" strokeWidth="1.5" />
-        <path d="M 100 180 Q 280 500 460 180" fill="none" stroke="#2563eb" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
+        <path d="M 100 180 Q 280 500 460 180" fill="none" stroke="#4f46e5" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
         <line x1="235" y1="380" x2="460" y2="180" stroke="#b42318" strokeWidth="3" strokeLinecap="round" className="anim-draw" />
         <circle cx="370" cy="300" r="7" fill="#06b6d4" stroke="#ffffff" strokeWidth="2" className="anim-pop" style={{ animationDelay: "0.9s" }} />
         <text x="520" y="330" fill="#475467" fontSize="18" fontStyle="italic">
@@ -98,7 +98,7 @@ function TangentGraph() {
         <text x="292" y="36" fill="#475467" fontSize="18" fontStyle="italic">
           y
         </text>
-        <text x="120" y="160" fill="#2563eb" fontSize="20" fontWeight="bold">
+        <text x="120" y="160" fill="#4f46e5" fontSize="20" fontWeight="bold">
           f(x) = x²
         </text>
         <text x="392" y="292" fill="#b42318" fontSize="17" fontWeight="bold">

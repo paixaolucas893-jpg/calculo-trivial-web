@@ -17,7 +17,7 @@ const LINK_PLAY =
 export default function SuportePage() {
   return (
     <div className="mx-auto w-full max-w-3xl px-5 py-12 sm:py-20">
-      <p className="text-sm font-bold tracking-widest text-[#2563EB]">
+      <p className="text-sm font-bold tracking-widest text-[#4F46E5]">
         SUPORTE
       </p>
       <h1 className="mt-3 text-4xl font-bold tracking-tight text-texto sm:text-5xl">
@@ -45,7 +45,7 @@ export default function SuportePage() {
         </p>
         <a
           href={LINK_EMAIL}
-          className="mt-6 inline-flex min-h-12 items-center justify-center rounded-xl bg-[#2563EB] px-6 py-3 font-bold text-white transition-colors hover:bg-[#1D4ED8]"
+          className="mt-6 inline-flex min-h-12 items-center justify-center rounded-xl bg-[#4F46E5] px-6 py-3 font-bold text-white transition-colors hover:bg-[#1D4ED8]"
         >
           Enviar e-mail para o suporte
         </a>
@@ -53,7 +53,7 @@ export default function SuportePage() {
           Prefere escrever do seu jeito? O endereço é{" "}
           <a
             href={LINK_EMAIL}
-            className="font-bold text-[#2563EB] underline underline-offset-4"
+            className="font-bold text-[#4F46E5] underline underline-offset-4"
           >
             {EMAIL_SUPORTE}
           </a>
@@ -112,7 +112,7 @@ export default function SuportePage() {
             href={LINK_PLAY}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#2563EB] px-6 py-3 font-bold text-white transition-colors hover:bg-[#1D4ED8]"
+            className="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#4F46E5] px-6 py-3 font-bold text-white transition-colors hover:bg-[#1D4ED8]"
           >
             Baixar na Google Play
           </a>

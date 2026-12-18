@@ -54,14 +54,14 @@ export default function EfeitosGlobais() {
     <>
       <div
         aria-hidden="true"
-        className="fixed left-0 top-0 z-50 h-1 bg-ciano transition-[width] duration-150"
+        className="fixed left-0 top-0 z-50 h-1 bg-destaque transition-[width] duration-150"
         style={{ width: `${progresso}%` }}
       />
       <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
         {SIMBOLOS.map((s) => (
           <span
             key={s.texto}
-            className={`anim-float absolute select-none font-bold text-primaria/10 ${s.classe}`}
+            className={`anim-float absolute select-none font-bold text-primaria/25 ${s.classe}`}
             style={{ animationDelay: s.atraso }}
           >
             {s.texto}

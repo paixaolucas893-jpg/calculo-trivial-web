@@ -97,7 +97,7 @@ function LineGraph() {
         <rect width="560" height="420" fill="url(#grade-aula)" />
         <line x1="20" y1="340" x2="540" y2="340" stroke="#475467" strokeWidth="1.5" />
         <line x1="140" y1="20" x2="140" y2="400" stroke="#475467" strokeWidth="1.5" />
-        <line x1="5" y1="400" x2="455" y2="20" stroke="#2563eb" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
+        <line x1="5" y1="400" x2="455" y2="20" stroke="#4f46e5" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
         {tableRows.map((row, index) => (
           <circle
             key={row.x}
@@ -117,7 +117,7 @@ function LineGraph() {
         <text x="152" y="36" fill="#475467" fontSize="18" fontStyle="italic">
           y
         </text>
-        <text x="420" y="52" fill="#2563eb" fontSize="20" fontWeight="bold">
+        <text x="420" y="52" fill="#4f46e5" fontSize="20" fontWeight="bold">
           f(x) = 2x + 1
         </text>
       </svg>
