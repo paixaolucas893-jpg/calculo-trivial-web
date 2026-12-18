@@ -29,19 +29,21 @@ const CHAVE = "calculo-trivial-progresso-v1";
 export type Progresso = {
   melhores: Partial<Record<AulaId, number>>;
   vistas: Partial<Record<AulaId, string[]>>;
+  erros: Partial<Record<AulaId, string[]>>;
 };
 
 export function lerProgresso(): Progresso {
   try {
     const bruto = window.localStorage.getItem(CHAVE);
-    if (!bruto) return { melhores: {}, vistas: {} };
+    if (!bruto) return { melhores: {}, vistas: {}, erros: {} };
     const dados = JSON.parse(bruto) as Progresso;
     return {
       melhores: dados.melhores ?? {},
       vistas: dados.vistas ?? {},
+      erros: dados.erros ?? {},
     };
   } catch {
-    return { melhores: {}, vistas: {} };
+    return { melhores: {}, vistas: {}, erros: {} };
   }
 }
 
@@ -76,12 +78,32 @@ export function registrarResultado(
   id: AulaId,
   acertos: number,
   questoesVistas: string[],
+  questoesErradas: string[] = [],
 ) {
   const progresso = lerProgresso();
   progresso.melhores[id] = Math.max(progresso.melhores[id] ?? 0, acertos);
   const vistas = new Set(progresso.vistas[id] ?? []);
   questoesVistas.forEach((questao) => vistas.add(questao));
   progresso.vistas[id] = [...vistas];
+  const erros = new Set(progresso.erros[id] ?? []);
+  questoesErradas.forEach((questao) => erros.add(questao));
+  progresso.erros[id] = [...erros];
   salvarProgresso(progresso);
   return progresso;
+}
+
+export function removerErro(id: AulaId, questaoId: string) {
+  const progresso = lerProgresso();
+  progresso.erros[id] = (progresso.erros[id] ?? []).filter(
+    (questao) => questao !== questaoId,
+  );
+  salvarProgresso(progresso);
+  return progresso;
+}
+
+export function totalErros(progresso: Progresso) {
+  return TRILHA.reduce(
+    (acc, aula) => acc + (progresso.erros[aula.id]?.length ?? 0),
+    0,
+  );
 }

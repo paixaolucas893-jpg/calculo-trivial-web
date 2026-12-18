@@ -80,8 +80,9 @@ export default function AtividadesAula({
       aulaId,
       score,
       questoes.map((q) => q.id),
+      questoes.filter((q, i) => selected[i] !== q.answer).map((q) => q.id),
     );
-  }, [finished, questoes, score, aulaId]);
+  }, [finished, questoes, score, aulaId, selected]);
 
   return (
     <div>

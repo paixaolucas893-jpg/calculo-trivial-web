@@ -1,4 +1,5 @@
 ﻿import Link from "next/link";
+import PainelProgresso from "@/components/progresso/PainelProgresso";
 import StatusAula from "@/components/progresso/StatusAula";
 
 const GOOGLE_PLAY_URL =
@@ -174,6 +175,9 @@ export default function Home() {
 
       <section aria-labelledby="trilha" className="bg-superficie">
         <div className="mx-auto max-w-[1120px] px-4 py-14 sm:px-6 lg:py-20">
+          <div className="mb-10 empty:mb-0">
+            <PainelProgresso />
+          </div>
           <h2
             id="trilha"
             className="text-3xl font-bold tracking-tight text-texto"

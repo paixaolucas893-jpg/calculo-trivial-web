@@ -22,7 +22,7 @@ function ler(): Progresso {
   return cache.progresso;
 }
 
-const VAZIO: Progresso = { melhores: {}, vistas: {} };
+const VAZIO: Progresso = { melhores: {}, vistas: {}, erros: {} };
 
 export function useProgresso(): Progresso {
   return useSyncExternalStore(assinar, ler, () => null) ?? VAZIO;
