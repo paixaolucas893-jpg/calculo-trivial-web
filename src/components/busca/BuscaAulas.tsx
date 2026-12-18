@@ -18,6 +18,8 @@ const ITENS = [
   { titulo: "Exercícios de Derivadas", href: "/aprender/derivadas/exercicios", tags: "exercicios derivadas gabarito" },
   { titulo: "Integrais", href: "/aprender/integrais", tags: "integral area antiderivada teorema fundamental" },
   { titulo: "Exercícios de Integrais", href: "/aprender/integrais/exercicios", tags: "exercicios integrais gabarito" },
+  { titulo: "Aplicações da derivada", href: "/aprender/aplicacoes-da-derivada", tags: "maximo minimo otimizacao ponto critico crescimento" },
+  { titulo: "Exercícios de aplicações da derivada", href: "/aprender/aplicacoes-da-derivada/exercicios", tags: "exercicios maximo minimo otimizacao gabarito" },
   { titulo: "Laboratório de gráficos", href: "/aprender/laboratorio", tags: "grafico interativo slider parabola seno exponencial" },
   { titulo: "Teste diagnóstico", href: "/aprender/diagnostico", tags: "teste nivel comecar diagnostico" },
   { titulo: "Revisão dos meus erros", href: "/aprender/revisao", tags: "erros revisao caderno" },

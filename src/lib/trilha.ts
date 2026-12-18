@@ -5,7 +5,8 @@
   | "limites"
   | "continuidade"
   | "derivadas"
-  | "integrais";
+  | "integrais"
+  | "aplicacoes-da-derivada";
 
 export const TRILHA: { id: AulaId; titulo: string; href: string }[] = [
   { id: "funcoes", titulo: "Funções", href: "/aprender/funcoes" },
@@ -27,6 +28,11 @@ export const TRILHA: { id: AulaId; titulo: string; href: string }[] = [
   },
   { id: "derivadas", titulo: "Derivadas", href: "/aprender/derivadas" },
   { id: "integrais", titulo: "Integrais", href: "/aprender/integrais" },
+  {
+    id: "aplicacoes-da-derivada",
+    titulo: "Aplicações da derivada",
+    href: "/aprender/aplicacoes-da-derivada",
+  },
 ];
 
 export const NOTA_MINIMA = 8; // 80% de 10 questões

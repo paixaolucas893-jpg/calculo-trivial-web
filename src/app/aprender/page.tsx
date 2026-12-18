@@ -61,7 +61,7 @@ export default function AprenderPage() {
             Não sabe por onde começar?
           </span>
           <span className="mt-1 block text-texto-secundario">
-            Faça o teste diagnóstico de 14 questões e descubra seu ponto de
+            Faça o teste diagnóstico de 16 questões e descubra seu ponto de
             partida na trilha.
           </span>
         </span>
@@ -305,6 +305,53 @@ export default function AprenderPage() {
             <p className="text-4xl font-bold text-ciano">∫ x² dx = x³/3 + C</p>
             <p className="mt-3 text-texto-claro-secundario">
               A antiderivada, com o famoso + C.
+            </p>
+          </div>
+        </div>
+      </article>
+
+        <article className="mt-10 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p className="text-sm font-medium uppercase tracking-wide text-primaria">
+            Aula 6 · Cálculo
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-texto">
+            Aplicações da derivada: onde a função vira
+          </h2>
+          <p className="mt-4 leading-relaxed text-texto-secundario">
+            Crescimento, decrescimento, pontos críticos e otimização: a derivada resolvendo problemas de maior e menor valor.
+          </p>
+          <ul className="mt-5 space-y-2 text-texto-secundario">
+            <li>Máximos, mínimos e otimização com f′(x) = 0.</li>
+            <li>✓ Exemplo resolvido de lucro máximo</li>
+            <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
+          </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="aplicacoes-da-derivada" />
+          </p>
+          <Link
+            href="/aprender/aplicacoes-da-derivada"
+            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
+          >
+            Começar a aula
+          </Link>
+          <Link
+            href="/aprender/aplicacoes-da-derivada/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
+          </Link>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
+        >
+          <div>
+            <p className="text-4xl font-bold text-ciano">f′(x) = 0</p>
+            <p className="mt-3 text-texto-claro-secundario">
+              Onde a tangente fica horizontal: máximo ou mínimo.
             </p>
           </div>
         </div>
