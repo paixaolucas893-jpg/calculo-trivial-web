@@ -8,6 +8,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/aprender",
     "/aprender/funcoes",
     "/aprender/funcoes/atividades",
+    "/aprender/limites",
+    "/aprender/limites/atividades",
+    "/aprender/continuidade",
+    "/aprender/continuidade/atividades",
+    "/aprender/derivadas",
+    "/aprender/derivadas/atividades",
+    "/aprender/integrais",
+    "/aprender/integrais/atividades",
+    "/aprender/funcao-afim-e-quadratica",
+    "/aprender/funcao-afim-e-quadratica/atividades",
     "/suporte",
   ];
   return routes.map((route) => ({

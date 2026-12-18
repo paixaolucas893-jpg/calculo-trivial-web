@@ -5,11 +5,11 @@ const GOOGLE_PLAY_URL =
 
 const highlights = [
   {
-    title: "Aula pública, sem conta",
+    title: "Aulas públicas, sem conta",
     description:
-      "Experimente a primeira aula, Funções, direto no navegador: gráfico, exemplo resolvido e exercícios com gabarito.",
-    href: "/aprender/funcoes",
-    action: "Experimentar a aula",
+      "Seis aulas gratuitas no navegador, do pré-cálculo às integrais: gráfico, exemplo resolvido, exercícios com gabarito e atividades interativas.",
+    href: "/aprender",
+    action: "Ver as aulas",
   },
   {
     title: "Aplicativo Android",
@@ -25,6 +25,45 @@ const highlights = [
       "Dúvida, problema ou sugestão? Fale com a gente pelo e-mail de suporte.",
     href: "/suporte",
     action: "Ir para o suporte",
+  },
+];
+
+const trail = [
+  {
+    step: "Aula 1 · Pré-cálculo",
+    title: "Funções",
+    description: "A máquina de transformar números: conceito, notação f(x), tabela e gráfico.",
+    href: "/aprender/funcoes",
+  },
+  {
+    step: "Pré-cálculo · Complemento",
+    title: "Função afim e quadrática",
+    description: "Reta e parábola: inclinação, intercepto, raízes e vértice.",
+    href: "/aprender/funcao-afim-e-quadratica",
+  },
+  {
+    step: "Aula 2 · Cálculo",
+    title: "Limites",
+    description: "Para onde a função está indo: aproximação, laterais e o buraco no gráfico.",
+    href: "/aprender/limites",
+  },
+  {
+    step: "Aula 3 · Cálculo",
+    title: "Continuidade",
+    description: "Desenhar sem tirar o lápis do papel: as três condições e os tipos de descontinuidade.",
+    href: "/aprender/continuidade",
+  },
+  {
+    step: "Aula 4 · Cálculo",
+    title: "Derivadas",
+    description: "A velocidade da mudança: reta tangente e a regra da potência.",
+    href: "/aprender/derivadas",
+  },
+  {
+    step: "Aula 5 · Cálculo",
+    title: "Integrais",
+    description: "A área sob a curva: antiderivada, o + C e o Teorema Fundamental.",
+    href: "/aprender/integrais",
   },
 ];
 
@@ -98,16 +137,17 @@ export default function Home() {
               <span className="text-ciano">Evolua além.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-texto-claro-secundario">
-              Conheça o aplicativo Cálculo Trivial e experimente uma aula
-              pública de Funções, sem criar conta: explicação, gráfico,
-              exemplo resolvido e exercícios com gabarito.
+              Conheça o aplicativo Cálculo Trivial e estude pela trilha de
+              aulas públicas, sem criar conta: do pré-cálculo às integrais,
+              com explicação, gráfico, exemplo resolvido e atividades
+              interativas.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
-                href="/aprender/funcoes"
+                href="/aprender"
                 className="flex min-h-12 items-center justify-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
               >
-                Experimentar a aula gratuita
+                Começar a trilha gratuita
               </Link>
               <a
                 href={GOOGLE_PLAY_URL}
@@ -121,6 +161,46 @@ export default function Home() {
           </div>
 
           <FunctionGraph />
+        </div>
+      </section>
+
+
+      <section aria-labelledby="trilha" className="bg-superficie">
+        <div className="mx-auto max-w-[1120px] px-4 py-14 sm:px-6 lg:py-20">
+          <h2
+            id="trilha"
+            className="text-3xl font-bold tracking-tight text-texto"
+          >
+            A trilha de aulas
+          </h2>
+          <p className="mt-4 max-w-[68ch] text-lg leading-relaxed text-texto-secundario">
+            Do pré-cálculo ao coração do cálculo 1, uma aula de cada vez —
+            cada uma com exemplo resolvido, exercícios com gabarito e
+            atividades interativas.
+          </p>
+          <ol className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {trail.map((lesson) => (
+              <li key={lesson.href}>
+                <Link
+                  href={lesson.href}
+                  className="anim-fade-up flex h-full flex-col rounded-2xl border border-borda bg-fundo p-6 transition-transform hover:-translate-y-1"
+                >
+                  <span className="text-sm font-medium uppercase tracking-wide text-primaria">
+                    {lesson.step}
+                  </span>
+                  <span className="mt-2 text-xl font-bold text-texto">
+                    {lesson.title}
+                  </span>
+                  <span className="mt-2 flex-1 leading-relaxed text-texto-secundario">
+                    {lesson.description}
+                  </span>
+                  <span className="mt-4 font-medium text-primaria">
+                    Começar a aula →
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 

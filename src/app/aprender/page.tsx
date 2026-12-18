@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Aprender",
   description:
-    "Aulas públicas de matemática do Cálculo Trivial, direto no navegador e sem precisar criar conta. Comece pela aula de Funções.",
+    "Aulas públicas de matemática do Cálculo Trivial, direto no navegador e sem precisar criar conta. Comece pela aula de Funções e siga para Limites.",
 };
 
 const GOOGLE_PLAY_URL =
@@ -66,6 +66,232 @@ export default function AprenderPage() {
             <p className="text-4xl font-bold text-ciano">f(x) = 2x + 1</p>
             <p className="mt-3 text-texto-claro-secundario">
               Entra um número, sai outro — sempre pela mesma regra.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article className="mt-10 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p className="text-sm font-medium uppercase tracking-wide text-primaria">
+            Aula 2 · Cálculo
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-texto">
+            Limites: para onde a função está indo
+          </h2>
+          <p className="mt-4 leading-relaxed text-texto-secundario">
+            A porta de entrada do cálculo: o que acontece perto de um ponto,
+            mesmo quando a função nem existe nele. Limites laterais, o caso
+            clássico do 0/0 e a regra de ouro dos dois lados.
+          </p>
+          <ul className="mt-5 space-y-2 text-texto-secundario">
+            <li>✓ Ideia de aproximação, sem decoreba</li>
+            <li>✓ Exemplo resolvido com tabela e gráfico</li>
+            <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
+          </ul>
+          <Link
+            href="/aprender/limites"
+            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
+          >
+            Começar a aula
+          </Link>
+          <Link
+            href="/aprender/limites/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
+          </Link>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
+        >
+          <div>
+            <p className="text-4xl font-bold text-ciano">lim (x → 1) f(x) = 2</p>
+            <p className="mt-3 text-texto-claro-secundario">
+              Chegar perto já conta — nem precisa chegar.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article className="mt-10 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p className="text-sm font-medium uppercase tracking-wide text-primaria">
+            Aula 3 · Cálculo
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-texto">
+            Continuidade: desenhar sem tirar o lápis do papel
+          </h2>
+          <p className="mt-4 leading-relaxed text-texto-secundario">
+            As três condições para uma função ser contínua em um ponto e os
+            três jeitos de ela falhar: buraco, salto e assíntota.
+          </p>
+          <ul className="mt-5 space-y-2 text-texto-secundario">
+            <li>✓ As três condições, sem decoreba</li>
+            <li>✓ Exemplo resolvido com gráfico do salto</li>
+            <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
+          </ul>
+          <Link
+            href="/aprender/continuidade"
+            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
+          >
+            Começar a aula
+          </Link>
+          <Link
+            href="/aprender/continuidade/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
+          </Link>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
+        >
+          <div>
+            <p className="text-4xl font-bold text-ciano">lim = f(a)</p>
+            <p className="mt-3 text-texto-claro-secundario">
+              Para onde a função vai é onde ela está.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article className="mt-10 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p className="text-sm font-medium uppercase tracking-wide text-primaria">
+            Aula 4 · Cálculo
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-texto">
+            Derivadas: a velocidade da mudança
+          </h2>
+          <p className="mt-4 leading-relaxed text-texto-secundario">
+            Taxa instantânea de variação, reta tangente e a regra da
+            potência — o coração do cálculo, construído sobre os limites.
+          </p>
+          <ul className="mt-5 space-y-2 text-texto-secundario">
+            <li>✓ Derivada como velocidade instantânea</li>
+            <li>✓ Exemplo resolvido com gráfico da tangente</li>
+            <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
+          </ul>
+          <Link
+            href="/aprender/derivadas"
+            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
+          >
+            Começar a aula
+          </Link>
+          <Link
+            href="/aprender/derivadas/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
+          </Link>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
+        >
+          <div>
+            <p className="text-4xl font-bold text-ciano">f&apos;(x) = 2x</p>
+            <p className="mt-3 text-texto-claro-secundario">
+              A inclinação da tangente, em cada ponto.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article className="mt-10 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p className="text-sm font-medium uppercase tracking-wide text-primaria">
+            Aula 5 · Cálculo
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-texto">
+            Integrais: a área sob a curva
+          </h2>
+          <p className="mt-4 leading-relaxed text-texto-secundario">
+            Somar infinitas fatias fininhas, desfazer derivadas e o Teorema
+            Fundamental do Cálculo ligando os dois mundos.
+          </p>
+          <ul className="mt-5 space-y-2 text-texto-secundario">
+            <li>✓ Integral como área sob a curva</li>
+            <li>✓ Exemplo resolvido com gráfico sombreado</li>
+            <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
+          </ul>
+          <Link
+            href="/aprender/integrais"
+            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
+          >
+            Começar a aula
+          </Link>
+          <Link
+            href="/aprender/integrais/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
+          </Link>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
+        >
+          <div>
+            <p className="text-4xl font-bold text-ciano">∫ x² dx = x³/3 + C</p>
+            <p className="mt-3 text-texto-claro-secundario">
+              A antiderivada, com o famoso + C.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article className="mt-10 grid gap-8 rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] sm:p-8 lg:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p className="text-sm font-medium uppercase tracking-wide text-primaria">
+            Pré-cálculo · Complemento da Aula 1
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-texto">
+            Função afim e quadrática: reta e parábola
+          </h2>
+          <p className="mt-4 leading-relaxed text-texto-secundario">
+            Inclinação e intercepto da reta, raízes e vértice da parábola —
+            a base que o cálculo usa o tempo todo.
+          </p>
+          <ul className="mt-5 space-y-2 text-texto-secundario">
+            <li>✓ Reta: inclinação e intercepto</li>
+            <li>✓ Exemplo resolvido com gráfico da parábola</li>
+            <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
+          </ul>
+          <Link
+            href="/aprender/funcao-afim-e-quadratica"
+            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
+          >
+            Começar a aula
+          </Link>
+          <Link
+            href="/aprender/funcao-afim-e-quadratica/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
+          </Link>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="flex items-center justify-center rounded-2xl bg-profundo p-6 text-center"
+        >
+          <div>
+            <p className="text-4xl font-bold text-ciano">f(x) = ax² + bx + c</p>
+            <p className="mt-3 text-texto-claro-secundario">
+              A parábola, com raízes e vértice.
             </p>
           </div>
         </div>
