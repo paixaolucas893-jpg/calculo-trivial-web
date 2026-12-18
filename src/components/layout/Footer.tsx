@@ -59,6 +59,16 @@ export default function Footer() {
             </li>
             <li>
               <a
+                href="https://calculo-trivial-app-646bb.web.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center text-texto-claro-secundario transition-colors hover:text-ciano"
+              >
+                Privacidade
+              </a>
+            </li>
+            <li>
+              <a
                 href="mailto:suporte.calculotrivial@gmail.com"
                 className="inline-flex min-h-12 items-center break-all text-texto-claro-secundario transition-colors hover:text-ciano"
               >

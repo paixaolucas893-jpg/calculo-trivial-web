@@ -11,12 +11,21 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://calculo-trivial-web.vercel.app"),
   title: {
     default: "Cálculo Trivial — Domine o cálculo. Evolua além.",
     template: "%s | Cálculo Trivial",
   },
   description:
     "Conheça o aplicativo Cálculo Trivial e aprenda matemática no navegador, com aulas públicas e sem precisar criar conta.",
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    siteName: "Cálculo Trivial",
+    title: "Cálculo Trivial — Domine o cálculo. Evolua além.",
+    description:
+      "Conheça o aplicativo Cálculo Trivial e aprenda matemática no navegador, com aulas públicas e sem precisar criar conta.",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
