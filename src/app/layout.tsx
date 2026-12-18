@@ -13,6 +13,9 @@ const roboto = Roboto({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://calculo-trivial-web.vercel.app"),
+  verification: {
+    google: "IlH_MVEM1kIP6d7THJ_LnW0rW0yTV5QPYEKSlDEetHQ",
+  },
   title: {
     default: "Cálculo Trivial — Domine o cálculo. Evolua além.",
     template: "%s | Cálculo Trivial",
