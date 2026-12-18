@@ -1,6 +1,11 @@
 ﻿import Link from "next/link";
 import PainelProgresso from "@/components/progresso/PainelProgresso";
 import StatusAula from "@/components/progresso/StatusAula";
+import {
+  Contadores,
+  FormulaDigitando,
+  Revelar,
+} from "@/components/efeitos/Efeitos";
 
 const GOOGLE_PLAY_URL =
   "https://play.google.com/store/apps/details?id=com.lucaszion01.calculotrivial";
@@ -9,7 +14,7 @@ const highlights = [
   {
     title: "Aulas públicas, sem conta",
     description:
-      "Seis aulas gratuitas no navegador, do pré-cálculo às integrais: gráfico, exemplo resolvido, exercícios com gabarito e atividades interativas.",
+      "Sete aulas gratuitas no navegador, do pré-cálculo às integrais: gráfico, exemplo resolvido, exercícios com gabarito e atividades interativas.",
     href: "/aprender",
     action: "Ver as aulas",
   },
@@ -36,6 +41,7 @@ const trail = [
     title: "Funções",
     description: "A máquina de transformar números: conceito, notação f(x), tabela e gráfico.",
     id: "funcoes" as const,
+    formula: "f(x) = 2x + 1",
     href: "/aprender/funcoes",
   },
   {
@@ -43,13 +49,23 @@ const trail = [
     title: "Função afim e quadrática",
     description: "Reta e parábola: inclinação, intercepto, raízes e vértice.",
     id: "funcao-afim-e-quadratica" as const,
+    formula: "f(x) = ax² + bx + c",
     href: "/aprender/funcao-afim-e-quadratica",
+  },
+  {
+    step: "Pré-cálculo · Complemento",
+    title: "Exponencial e logaritmo",
+    description: "Crescimento que acelera: a^x, logaritmo como expoente e suas propriedades.",
+    id: "exponencial-e-logaritmo" as const,
+    formula: "log₂ 8 = 3",
+    href: "/aprender/exponencial-e-logaritmo",
   },
   {
     step: "Aula 2 · Cálculo",
     title: "Limites",
     description: "Para onde a função está indo: aproximação, laterais e o buraco no gráfico.",
     id: "limites" as const,
+    formula: "lim (x→1) f(x) = 2",
     href: "/aprender/limites",
   },
   {
@@ -57,6 +73,7 @@ const trail = [
     title: "Continuidade",
     description: "Desenhar sem tirar o lápis do papel: as três condições e os tipos de descontinuidade.",
     id: "continuidade" as const,
+    formula: "lim = f(a)",
     href: "/aprender/continuidade",
   },
   {
@@ -64,6 +81,7 @@ const trail = [
     title: "Derivadas",
     description: "A velocidade da mudança: reta tangente e a regra da potência.",
     id: "derivadas" as const,
+    formula: "f′(x) = 2x",
     href: "/aprender/derivadas",
   },
   {
@@ -71,6 +89,7 @@ const trail = [
     title: "Integrais",
     description: "A área sob a curva: antiderivada, o + C e o Teorema Fundamental.",
     id: "integrais" as const,
+    formula: "∫ x² dx = x³/3 + C",
     href: "/aprender/integrais",
   },
 ];
@@ -134,8 +153,15 @@ function FunctionGraph() {
 export default function Home() {
   return (
     <>
-      <section className="bg-profundo text-texto-claro">
-        <div className="mx-auto grid max-w-[1120px] items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-24">
+      <section className="relative overflow-hidden bg-profundo text-texto-claro">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 select-none">
+          <span className="anim-float absolute right-[6%] top-10 text-6xl font-bold text-ciano/20">∫</span>
+          <span className="anim-float absolute right-[22%] top-32 text-3xl font-bold text-ciano/20 [animation-delay:1s]">π</span>
+          <span className="anim-float absolute bottom-14 right-[10%] text-4xl font-bold text-ciano/20 [animation-delay:2s]">√x</span>
+          <span className="anim-float absolute bottom-32 left-[4%] text-3xl font-bold text-ciano/15 [animation-delay:0.5s]">∞</span>
+          <span className="anim-float absolute left-[42%] top-8 text-2xl font-bold text-ciano/15 [animation-delay:1.5s]">Σ</span>
+        </div>
+        <div className="relative mx-auto grid max-w-[1120px] items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-24">
           <div className="anim-fade-up">
             <p className="font-medium uppercase tracking-[0.18em] text-ciano">
               Matemática no navegador e no Android
@@ -166,6 +192,8 @@ export default function Home() {
                 Baixar na Google Play
               </a>
             </div>
+            <FormulaDigitando />
+            <Contadores />
           </div>
 
           <FunctionGraph />
@@ -190,11 +218,12 @@ export default function Home() {
             atividades interativas.
           </p>
           <ol className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {trail.map((lesson) => (
+            {trail.map((lesson, indice) => (
               <li key={lesson.href}>
+                <Revelar atraso={(indice % 3) * 120}>
                 <Link
                   href={lesson.href}
-                  className="anim-fade-up flex h-full flex-col rounded-2xl border border-borda bg-fundo p-6 transition-transform hover:-translate-y-1"
+                  className="group flex h-full flex-col rounded-2xl border border-borda bg-fundo p-6 transition-all hover:-translate-y-1 hover:border-primaria hover:shadow-[0_8px_24px_rgba(37,99,235,0.12)]"
                 >
                   <span className="text-sm font-medium uppercase tracking-wide text-primaria">
                     {lesson.step}
@@ -208,13 +237,55 @@ export default function Home() {
                   <span className="mt-4">
                     <StatusAula aulaId={lesson.id} />
                   </span>
-                  <span className="mt-3 font-medium text-primaria">
+                  <span
+                    aria-hidden="true"
+                    className="mt-4 font-mono text-sm text-texto-secundario/60 transition-all group-hover:text-primaria"
+                  >
+                    {lesson.formula}
+                  </span>
+                  <span className="mt-2 font-medium text-primaria">
                     Começar a aula →
                   </span>
                 </Link>
+                </Revelar>
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section aria-label="Laboratório e teste diagnóstico" className="bg-fundo">
+        <div className="mx-auto max-w-[1120px] px-4 pb-14 sm:px-6 lg:pb-20">
+          <Link
+            href="/aprender/laboratorio"
+            className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-profundo p-6 text-texto-claro transition-transform hover:-translate-y-0.5"
+          >
+            <span>
+              <span className="block text-lg font-bold">
+                Laboratório de gráficos interativos
+              </span>
+              <span className="mt-1 block text-texto-claro-secundario">
+                Mexa nos coeficientes e veja a curva, o vértice e a tangente
+                mudarem ao vivo.
+              </span>
+            </span>
+            <span className="font-medium text-ciano">Abrir o laboratório →</span>
+          </Link>
+          <Link
+            href="/aprender/diagnostico"
+            className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-borda bg-superficie p-6 transition-colors hover:border-primaria"
+          >
+            <span>
+              <span className="block text-lg font-bold text-texto">
+                Não sabe por onde começar?
+              </span>
+              <span className="mt-1 block text-texto-secundario">
+                Faça o teste diagnóstico de 14 questões e descubra seu ponto
+                de partida na trilha.
+              </span>
+            </span>
+            <span className="font-medium text-primaria">Fazer o teste →</span>
+          </Link>
         </div>
       </section>
 

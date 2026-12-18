@@ -93,3 +93,19 @@
   60%, 90% { opacity: 1; transform: translateX(0); }
   100% { opacity: 0; }
 }
+
+@layer utilities {
+  .anim-float {
+    animation: floaty 5s ease-in-out infinite;
+  }
+  .anim-blink {
+    animation: blink 1s step-end infinite;
+  }
+}
+@keyframes floaty {
+  0%, 100% { transform: translateY(0) rotate(-4deg); }
+  50% { transform: translateY(-14px) rotate(4deg); }
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
