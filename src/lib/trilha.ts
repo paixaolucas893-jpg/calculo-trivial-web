@@ -1,0 +1,87 @@
+export type AulaId =
+  | "funcoes"
+  | "funcao-afim-e-quadratica"
+  | "limites"
+  | "continuidade"
+  | "derivadas"
+  | "integrais";
+
+export const TRILHA: { id: AulaId; titulo: string; href: string }[] = [
+  { id: "funcoes", titulo: "Funções", href: "/aprender/funcoes" },
+  {
+    id: "funcao-afim-e-quadratica",
+    titulo: "Função afim e quadrática",
+    href: "/aprender/funcao-afim-e-quadratica",
+  },
+  { id: "limites", titulo: "Limites", href: "/aprender/limites" },
+  {
+    id: "continuidade",
+    titulo: "Continuidade",
+    href: "/aprender/continuidade",
+  },
+  { id: "derivadas", titulo: "Derivadas", href: "/aprender/derivadas" },
+  { id: "integrais", titulo: "Integrais", href: "/aprender/integrais" },
+];
+
+export const NOTA_MINIMA = 8; // 80% de 10 questões
+const CHAVE = "calculo-trivial-progresso-v1";
+
+export type Progresso = {
+  melhores: Partial<Record<AulaId, number>>;
+  vistas: Partial<Record<AulaId, string[]>>;
+};
+
+export function lerProgresso(): Progresso {
+  try {
+    const bruto = window.localStorage.getItem(CHAVE);
+    if (!bruto) return { melhores: {}, vistas: {} };
+    const dados = JSON.parse(bruto) as Progresso;
+    return {
+      melhores: dados.melhores ?? {},
+      vistas: dados.vistas ?? {},
+    };
+  } catch {
+    return { melhores: {}, vistas: {} };
+  }
+}
+
+export function salvarProgresso(progresso: Progresso) {
+  try {
+    window.localStorage.setItem(CHAVE, JSON.stringify(progresso));
+    window.dispatchEvent(new Event("progresso-atualizado"));
+  } catch {
+    // Navegador sem armazenamento disponível: o site continua utilizável.
+  }
+}
+
+export function aulaAnterior(id: AulaId) {
+  const indice = TRILHA.findIndex((aula) => aula.id === id);
+  return indice > 0 ? TRILHA[indice - 1] : null;
+}
+
+export function proximaAula(id: AulaId) {
+  const indice = TRILHA.findIndex((aula) => aula.id === id);
+  return indice >= 0 && indice < TRILHA.length - 1
+    ? TRILHA[indice + 1]
+    : null;
+}
+
+export function estaDesbloqueada(id: AulaId, progresso: Progresso) {
+  const anterior = aulaAnterior(id);
+  if (!anterior) return true;
+  return (progresso.melhores[anterior.id] ?? 0) >= NOTA_MINIMA;
+}
+
+export function registrarResultado(
+  id: AulaId,
+  acertos: number,
+  questoesVistas: string[],
+) {
+  const progresso = lerProgresso();
+  progresso.melhores[id] = Math.max(progresso.melhores[id] ?? 0, acertos);
+  const vistas = new Set(progresso.vistas[id] ?? []);
+  questoesVistas.forEach((questao) => vistas.add(questao));
+  progresso.vistas[id] = [...vistas];
+  salvarProgresso(progresso);
+  return progresso;
+}

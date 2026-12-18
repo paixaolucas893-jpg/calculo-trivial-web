@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import AtividadesDerivadas from "@/components/atividades/AtividadesDerivadas";
+import AtividadesAula from "@/components/atividades/AtividadesAula";
+import ProtecaoAula from "@/components/progresso/ProtecaoAula";
+import { BANCO_DERIVADAS } from "@/lib/questoes";
 
 export const metadata: Metadata = {
   title: "Atividades de Derivadas",
@@ -10,6 +12,7 @@ export const metadata: Metadata = {
 
 export default function AtividadesPage() {
   return (
+    <ProtecaoAula aulaId="derivadas">
     <div className="mx-auto max-w-[1120px] px-4 py-12 sm:px-6 lg:py-16">
       <nav aria-label="Você está aqui" className="text-sm text-texto-secundario">
         <Link href="/aprender" className="font-medium text-primaria hover:underline">Aprender</Link>{" "}
@@ -24,12 +27,13 @@ export default function AtividadesPage() {
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-texto-secundario">
           Responda no seu ritmo: cada questão mostra na hora se você acertou e
-          explica o porquê. Nada é salvo e não precisa de conta.
+          explica o porquê. Seu progresso fica salvo neste navegador, sem precisar de conta.
         </p>
       </div>
       <div className="mt-10 max-w-[68ch]">
-        <AtividadesDerivadas />
+        <AtividadesAula aulaId="derivadas" banco={BANCO_DERIVADAS} />
       </div>
     </div>
+    </ProtecaoAula>
   );
 }

@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
+import StatusAula from "@/components/progresso/StatusAula";
 
 export const metadata: Metadata = {
   title: "Aprender",
@@ -44,6 +45,9 @@ export default function AprenderPage() {
             <li>✓ Três exercícios com gabarito revelável</li>
             <li>✓ Atividades interativas com feedback imediato</li>
           </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="funcoes" />
+          </p>
           <Link
             href="/aprender/funcoes"
             className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
@@ -90,6 +94,9 @@ export default function AprenderPage() {
             <li>✓ Três exercícios com gabarito revelável</li>
             <li>✓ Atividades interativas com feedback imediato</li>
           </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="limites" />
+          </p>
           <Link
             href="/aprender/limites"
             className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
@@ -135,6 +142,9 @@ export default function AprenderPage() {
             <li>✓ Três exercícios com gabarito revelável</li>
             <li>✓ Atividades interativas com feedback imediato</li>
           </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="continuidade" />
+          </p>
           <Link
             href="/aprender/continuidade"
             className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
@@ -180,6 +190,9 @@ export default function AprenderPage() {
             <li>✓ Três exercícios com gabarito revelável</li>
             <li>✓ Atividades interativas com feedback imediato</li>
           </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="derivadas" />
+          </p>
           <Link
             href="/aprender/derivadas"
             className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
@@ -225,6 +238,9 @@ export default function AprenderPage() {
             <li>✓ Três exercícios com gabarito revelável</li>
             <li>✓ Atividades interativas com feedback imediato</li>
           </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="integrais" />
+          </p>
           <Link
             href="/aprender/integrais"
             className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
@@ -270,6 +286,9 @@ export default function AprenderPage() {
             <li>✓ Três exercícios com gabarito revelável</li>
             <li>✓ Atividades interativas com feedback imediato</li>
           </ul>
+          <p className="mt-5">
+            <StatusAula aulaId="funcao-afim-e-quadratica" />
+          </p>
           <Link
             href="/aprender/funcao-afim-e-quadratica"
             className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"

@@ -1,4 +1,5 @@
 ﻿import Link from "next/link";
+import StatusAula from "@/components/progresso/StatusAula";
 
 const GOOGLE_PLAY_URL =
   "https://play.google.com/store/apps/details?id=com.lucaszion01.calculotrivial";
@@ -33,36 +34,42 @@ const trail = [
     step: "Aula 1 · Pré-cálculo",
     title: "Funções",
     description: "A máquina de transformar números: conceito, notação f(x), tabela e gráfico.",
+    id: "funcoes" as const,
     href: "/aprender/funcoes",
   },
   {
     step: "Pré-cálculo · Complemento",
     title: "Função afim e quadrática",
     description: "Reta e parábola: inclinação, intercepto, raízes e vértice.",
+    id: "funcao-afim-e-quadratica" as const,
     href: "/aprender/funcao-afim-e-quadratica",
   },
   {
     step: "Aula 2 · Cálculo",
     title: "Limites",
     description: "Para onde a função está indo: aproximação, laterais e o buraco no gráfico.",
+    id: "limites" as const,
     href: "/aprender/limites",
   },
   {
     step: "Aula 3 · Cálculo",
     title: "Continuidade",
     description: "Desenhar sem tirar o lápis do papel: as três condições e os tipos de descontinuidade.",
+    id: "continuidade" as const,
     href: "/aprender/continuidade",
   },
   {
     step: "Aula 4 · Cálculo",
     title: "Derivadas",
     description: "A velocidade da mudança: reta tangente e a regra da potência.",
+    id: "derivadas" as const,
     href: "/aprender/derivadas",
   },
   {
     step: "Aula 5 · Cálculo",
     title: "Integrais",
     description: "A área sob a curva: antiderivada, o + C e o Teorema Fundamental.",
+    id: "integrais" as const,
     href: "/aprender/integrais",
   },
 ];
@@ -194,7 +201,10 @@ export default function Home() {
                   <span className="mt-2 flex-1 leading-relaxed text-texto-secundario">
                     {lesson.description}
                   </span>
-                  <span className="mt-4 font-medium text-primaria">
+                  <span className="mt-4">
+                    <StatusAula aulaId={lesson.id} />
+                  </span>
+                  <span className="mt-3 font-medium text-primaria">
                     Começar a aula →
                   </span>
                 </Link>

@@ -1,0 +1,2185 @@
+export type Questao = {
+  id: string;
+  prompt: string;
+  options: string[];
+  answer: number;
+  explanation: string;
+};
+
+export const BANCO_FUNCOES: Questao[] = [
+  {
+    "id": "funcoes-1",
+    "prompt": "Se f(x) = 2x + 1, quanto é f(4)?",
+    "options": [
+      "11",
+      "6",
+      "16",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Substitua x por 4: 2·(4) + 1 = 9."
+  },
+  {
+    "id": "funcoes-2",
+    "prompt": "Se f(x) = 3x − 2, quanto é f(5)?",
+    "options": [
+      "15",
+      "10",
+      "13",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "Substitua x por 5: 3·(5) − 2 = 13."
+  },
+  {
+    "id": "funcoes-3",
+    "prompt": "Se f(x) = −1x + 7, quanto é f(3)?",
+    "options": [
+      "6",
+      "4",
+      "1",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "Substitua x por 3: −1·(3) + 7 = 4."
+  },
+  {
+    "id": "funcoes-4",
+    "prompt": "Se f(x) = 4x + 0, quanto é f(−2)?",
+    "options": [
+      "−8",
+      "−6",
+      "−11",
+      "−1"
+    ],
+    "answer": 0,
+    "explanation": "Substitua x por −2: 4·(−2) + 0 = −8."
+  },
+  {
+    "id": "funcoes-5",
+    "prompt": "Se f(x) = 5x + 3, quanto é f(2)?",
+    "options": [
+      "15",
+      "10",
+      "20",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "Substitua x por 2: 5·(2) + 3 = 13."
+  },
+  {
+    "id": "funcoes-6",
+    "prompt": "Se f(x) = −2x − 1, quanto é f(−4)?",
+    "options": [
+      "9",
+      "4",
+      "7",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Substitua x por −4: −2·(−4) − 1 = 7."
+  },
+  {
+    "id": "funcoes-7",
+    "prompt": "Se f(x) = 1x − 6, quanto é f(9)?",
+    "options": [
+      "5",
+      "3",
+      "0",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Substitua x por 9: 1·(9) − 6 = 3."
+  },
+  {
+    "id": "funcoes-8",
+    "prompt": "Se f(x) = 6x − 5, quanto é f(3)?",
+    "options": [
+      "13",
+      "15",
+      "10",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "Substitua x por 3: 6·(3) − 5 = 13."
+  },
+  {
+    "id": "funcoes-9",
+    "prompt": "Se g(x) = x² + 1, quanto é g(−3)?",
+    "options": [
+      "12",
+      "7",
+      "17",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "g(−3) = (−3)² + 1 = 9 + 1 = 10."
+  },
+  {
+    "id": "funcoes-10",
+    "prompt": "Se g(x) = x² − 4, quanto é g(2)?",
+    "options": [
+      "2",
+      "−3",
+      "0",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "g(2) = (2)² − 4 = 4 − 4 = 0."
+  },
+  {
+    "id": "funcoes-11",
+    "prompt": "Se g(x) = x² + 9, quanto é g(1)?",
+    "options": [
+      "12",
+      "10",
+      "7",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "g(1) = (1)² + 9 = 1 + 9 = 10."
+  },
+  {
+    "id": "funcoes-12",
+    "prompt": "Se g(x) = x² − 1, quanto é g(5)?",
+    "options": [
+      "24",
+      "26",
+      "21",
+      "31"
+    ],
+    "answer": 0,
+    "explanation": "g(5) = (5)² − 1 = 25 − 1 = 24."
+  },
+  {
+    "id": "funcoes-13",
+    "prompt": "Se f(x) = 2x + 3 e f(x) = 11, quanto vale x?",
+    "options": [
+      "5",
+      "2",
+      "8",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "2x = 8, logo x = 4."
+  },
+  {
+    "id": "funcoes-14",
+    "prompt": "Se f(x) = 3x + 1 e f(x) = 16, quanto vale x?",
+    "options": [
+      "6",
+      "3",
+      "5",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "3x = 15, logo x = 5."
+  },
+  {
+    "id": "funcoes-15",
+    "prompt": "Se f(x) = −2x + 8 e f(x) = 2, quanto vale x?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "−2x = −6, logo x = 3."
+  },
+  {
+    "id": "funcoes-16",
+    "prompt": "Se f(x) = 4x − 4 e f(x) = 12, quanto vale x?",
+    "options": [
+      "4",
+      "5",
+      "2",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "4x = 16, logo x = 4."
+  },
+  {
+    "id": "funcoes-17",
+    "prompt": "Uma corrida custa C(d) = 6 + 2,5d reais. Quanto custa uma corrida de 8 km?",
+    "options": [
+      "R$ 31,00",
+      "R$ 14,00",
+      "R$ 22,00",
+      "R$ 26,00"
+    ],
+    "answer": 3,
+    "explanation": "C(8) = 6 + 2,5·8 = 26 reais."
+  },
+  {
+    "id": "funcoes-18",
+    "prompt": "Uma corrida custa C(d) = 5 + 2d reais. Quanto custa uma corrida de 10 km?",
+    "options": [
+      "R$ 30,00",
+      "R$ 15,00",
+      "R$ 25,00",
+      "R$ 21,00"
+    ],
+    "answer": 2,
+    "explanation": "C(10) = 5 + 2·10 = 25 reais."
+  },
+  {
+    "id": "funcoes-19",
+    "prompt": "Uma corrida custa C(d) = 8 + 3d reais. Quanto custa uma corrida de 10 km?",
+    "options": [
+      "R$ 43,00",
+      "R$ 38,00",
+      "R$ 18,00",
+      "R$ 34,00"
+    ],
+    "answer": 1,
+    "explanation": "C(10) = 8 + 3·10 = 38 reais."
+  },
+  {
+    "id": "funcoes-20",
+    "prompt": "Uma corrida custa C(d) = 4 + 1,5d reais. Quanto custa uma corrida de 10 km?",
+    "options": [
+      "R$ 19,00",
+      "R$ 24,00",
+      "R$ 14,00",
+      "R$ 15,00"
+    ],
+    "answer": 0,
+    "explanation": "C(10) = 4 + 1,5·10 = 19 reais."
+  },
+  {
+    "id": "funcoes-21",
+    "prompt": "Em f(5) = 12, o número 5 representa…",
+    "options": [
+      "A saída",
+      "O nome da função",
+      "A inclinação",
+      "A entrada (valor de x)"
+    ],
+    "answer": 3,
+    "explanation": "f(entrada) = saída: 5 entra, 12 sai."
+  },
+  {
+    "id": "funcoes-22",
+    "prompt": "Uma função é uma regra que associa cada entrada a…",
+    "options": [
+      "Duas saídas",
+      "Nenhuma saída",
+      "Exatamente uma saída",
+      "Infinitas saídas"
+    ],
+    "answer": 2,
+    "explanation": "É a definição: uma entrada, uma única saída."
+  },
+  {
+    "id": "funcoes-23",
+    "prompt": "O domínio de uma função é…",
+    "options": [
+      "O conjunto das saídas",
+      "O conjunto das entradas permitidas",
+      "O gráfico inteiro",
+      "O valor máximo"
+    ],
+    "answer": 1,
+    "explanation": "Domínio = entradas; imagem = saídas."
+  },
+  {
+    "id": "funcoes-24",
+    "prompt": "A imagem de uma função é…",
+    "options": [
+      "O conjunto das saídas obtidas",
+      "O conjunto das entradas",
+      "O eixo x",
+      "A fórmula"
+    ],
+    "answer": 0,
+    "explanation": "Imagem é o que a função produz."
+  },
+  {
+    "id": "funcoes-25",
+    "prompt": "f(x) significa…",
+    "options": [
+      "f vezes x",
+      "f mais x",
+      "f dividido por x",
+      "A saída da função f para a entrada x"
+    ],
+    "answer": 3,
+    "explanation": "Não é multiplicação: é notação de função."
+  },
+  {
+    "id": "funcoes-26",
+    "prompt": "Se a tabela mostra x=0→3, x=1→5, x=2→7, a regra provável é…",
+    "options": [
+      "f(x) = x + 3",
+      "f(x) = 3x",
+      "f(x) = 2x + 3",
+      "f(x) = 2x + 1"
+    ],
+    "answer": 2,
+    "explanation": "Cada passo em x soma 2 na saída, começando em 3."
+  },
+  {
+    "id": "funcoes-27",
+    "prompt": "No gráfico, f(2) é…",
+    "options": [
+      "A largura da curva",
+      "A altura da curva em x = 2",
+      "O ponto onde cruza o eixo x",
+      "A inclinação"
+    ],
+    "answer": 1,
+    "explanation": "É o valor y correspondente a x = 2."
+  },
+  {
+    "id": "funcoes-28",
+    "prompt": "Qual relação NÃO é função?",
+    "options": [
+      "Uma entrada com duas saídas diferentes",
+      "f(x) = x²",
+      "f(x) = 2x + 1",
+      "f(x) = 5"
+    ],
+    "answer": 0,
+    "explanation": "Função exige saída única para cada entrada."
+  },
+  {
+    "id": "funcoes-29",
+    "prompt": "Se f(x) = 7 para todo x, f(100) vale…",
+    "options": [
+      "100",
+      "700",
+      "0",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Função constante: a saída não muda."
+  },
+  {
+    "id": "funcoes-30",
+    "prompt": "Dobrando a entrada de f(x) = 3x, a saída…",
+    "options": [
+      "Triplica",
+      "Fica igual",
+      "Também dobra",
+      "Soma 3"
+    ],
+    "answer": 2,
+    "explanation": "f(2x) = 6x = 2·f(x)."
+  }
+];
+
+export const BANCO_AFIM_QUADRATICA: Questao[] = [
+  {
+    "id": "funcao-afim-e-quadratica-1",
+    "prompt": "Em f(x) = 3x + 2, a inclinação da reta é…",
+    "options": [
+      "2",
+      "−3",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "A inclinação é o coeficiente de x."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-2",
+    "prompt": "Em f(x) = −1x + 5, a inclinação da reta é…",
+    "options": [
+      "5",
+      "1",
+      "−1",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "A inclinação é o coeficiente de x."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-3",
+    "prompt": "Em f(x) = 2x − 7, a inclinação da reta é…",
+    "options": [
+      "−7",
+      "2",
+      "−2",
+      "−5"
+    ],
+    "answer": 1,
+    "explanation": "A inclinação é o coeficiente de x."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-4",
+    "prompt": "Em f(x) = −4x − 3, a inclinação da reta é…",
+    "options": [
+      "−4",
+      "−3",
+      "4",
+      "−7"
+    ],
+    "answer": 0,
+    "explanation": "A inclinação é o coeficiente de x."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-5",
+    "prompt": "Em f(x) = 5x + 4, a inclinação da reta é…",
+    "options": [
+      "4",
+      "−5",
+      "9",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "A inclinação é o coeficiente de x."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-6",
+    "prompt": "Em f(x) = 1x + 9, a inclinação da reta é…",
+    "options": [
+      "9",
+      "−1",
+      "1",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "A inclinação é o coeficiente de x."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-7",
+    "prompt": "O zero de f(x) = 2x + 6 é…",
+    "options": [
+      "3",
+      "−3",
+      "2",
+      "−1"
+    ],
+    "answer": 1,
+    "explanation": "2x = −6, logo x = −3."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-8",
+    "prompt": "O zero de f(x) = 3x − 9 é…",
+    "options": [
+      "3",
+      "−3",
+      "8",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "3x = 9, logo x = 3."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-9",
+    "prompt": "O zero de f(x) = −2x + 4 é…",
+    "options": [
+      "−2",
+      "7",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "−2x = −4, logo x = 2."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-10",
+    "prompt": "O zero de f(x) = 4x + 8 é…",
+    "options": [
+      "2",
+      "3",
+      "−2",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "4x = −8, logo x = −2."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-11",
+    "prompt": "As raízes de x² − 5x + 6 são…",
+    "options": [
+      "−2 e −3",
+      "2 e 3",
+      "5 e 6",
+      "3 e 4"
+    ],
+    "answer": 1,
+    "explanation": "Soma 5 e produto 6: 2 e 3."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-12",
+    "prompt": "As raízes de x² − 5x + 4 são…",
+    "options": [
+      "1 e 4",
+      "−1 e −4",
+      "5 e 4",
+      "2 e 5"
+    ],
+    "answer": 0,
+    "explanation": "Soma 5 e produto 4: 1 e 4."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-13",
+    "prompt": "As raízes de x² − 4x − 5 são…",
+    "options": [
+      "1 e −5",
+      "4 e −5",
+      "0 e 6",
+      "−1 e 5"
+    ],
+    "answer": 3,
+    "explanation": "Soma 4 e produto −5: −1 e 5."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-14",
+    "prompt": "As raízes de x² − 9x + 18 são…",
+    "options": [
+      "−3 e −6",
+      "9 e 18",
+      "3 e 6",
+      "4 e 7"
+    ],
+    "answer": 2,
+    "explanation": "Soma 9 e produto 18: 3 e 6."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-15",
+    "prompt": "As raízes de x² + 5x + 6 são…",
+    "options": [
+      "2 e 3",
+      "−2 e −3",
+      "−5 e 6",
+      "−1 e −2"
+    ],
+    "answer": 1,
+    "explanation": "Soma −5 e produto 6: −2 e −3."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-16",
+    "prompt": "As raízes de x² − 9x + 14 são…",
+    "options": [
+      "2 e 7",
+      "−2 e −7",
+      "9 e 14",
+      "3 e 8"
+    ],
+    "answer": 0,
+    "explanation": "Soma 9 e produto 14: 2 e 7."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-17",
+    "prompt": "O vértice de f(x) = x² − 4x + 3 é…",
+    "options": [
+      "(1, 0)",
+      "(2, 1)",
+      "(0, 3)",
+      "(2, −1)"
+    ],
+    "answer": 3,
+    "explanation": "No meio das raízes 1 e 3: x = 2, e f(2) = −1."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-18",
+    "prompt": "O vértice de f(x) = x² − 8x + 12 é…",
+    "options": [
+      "(2, 0)",
+      "(4, 4)",
+      "(4, −4)",
+      "(0, 12)"
+    ],
+    "answer": 2,
+    "explanation": "No meio das raízes 2 e 6: x = 4, e f(4) = −4."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-19",
+    "prompt": "O vértice de f(x) = x² − 2x − 8 é…",
+    "options": [
+      "(−2, 0)",
+      "(1, −9)",
+      "(1, 9)",
+      "(0, −8)"
+    ],
+    "answer": 1,
+    "explanation": "No meio das raízes −2 e 4: x = 1, e f(1) = −9."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-20",
+    "prompt": "O vértice de f(x) = x² − 6x + 5 é…",
+    "options": [
+      "(3, −4)",
+      "(1, 0)",
+      "(3, 4)",
+      "(0, 5)"
+    ],
+    "answer": 0,
+    "explanation": "No meio das raízes 1 e 5: x = 3, e f(3) = −4."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-21",
+    "prompt": "O gráfico da função afim é…",
+    "options": [
+      "Uma parábola",
+      "Um círculo",
+      "Uma hipérbole",
+      "Uma reta"
+    ],
+    "answer": 3,
+    "explanation": "f(x) = ax + b desenha uma reta."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-22",
+    "prompt": "Se a < 0 na função afim, a reta…",
+    "options": [
+      "Sobe",
+      "É horizontal",
+      "Desce",
+      "É vertical"
+    ],
+    "answer": 2,
+    "explanation": "Inclinação negativa: x cresce, f(x) diminui."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-23",
+    "prompt": "O gráfico da função quadrática é…",
+    "options": [
+      "Uma reta",
+      "Uma parábola",
+      "Uma senoide",
+      "Um ponto"
+    ],
+    "answer": 1,
+    "explanation": "f(x) = ax² + bx + c desenha uma parábola."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-24",
+    "prompt": "Se a > 0 na quadrática, a parábola…",
+    "options": [
+      "Abre para cima, com mínimo",
+      "Abre para baixo",
+      "É uma reta",
+      "Não tem vértice"
+    ],
+    "answer": 0,
+    "explanation": "Concavidade para cima: vértice é o ponto mais baixo."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-25",
+    "prompt": "Se a < 0 na quadrática, o vértice é…",
+    "options": [
+      "O ponto mínimo",
+      "Uma raiz",
+      "O intercepto",
+      "O ponto máximo"
+    ],
+    "answer": 3,
+    "explanation": "Parábola abrindo para baixo tem topo no vértice."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-26",
+    "prompt": "As raízes da quadrática são onde a parábola…",
+    "options": [
+      "Tem o vértice",
+      "Cruza o eixo y",
+      "Cruza o eixo x",
+      "Muda de concavidade"
+    ],
+    "answer": 2,
+    "explanation": "Raiz é onde f(x) = 0."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-27",
+    "prompt": "O termo c em ax² + bx + c é…",
+    "options": [
+      "A inclinação",
+      "Onde a parábola cruza o eixo y",
+      "Uma raiz",
+      "O vértice"
+    ],
+    "answer": 1,
+    "explanation": "f(0) = c."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-28",
+    "prompt": "Uma parábola com Δ < 0…",
+    "options": [
+      "Não cruza o eixo x",
+      "Cruza duas vezes",
+      "É uma reta",
+      "Tem vértice na origem"
+    ],
+    "answer": 0,
+    "explanation": "Sem raízes reais: não toca o eixo x."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-29",
+    "prompt": "O x do vértice fica…",
+    "options": [
+      "Na maior raiz",
+      "Sempre em 0",
+      "No intercepto",
+      "No meio das raízes"
+    ],
+    "answer": 3,
+    "explanation": "A parábola é simétrica em torno do vértice."
+  },
+  {
+    "id": "funcao-afim-e-quadratica-30",
+    "prompt": "f(x) = −x² + 4 tem valor máximo…",
+    "options": [
+      "0",
+      "2",
+      "4",
+      "−4"
+    ],
+    "answer": 2,
+    "explanation": "Vértice em (0, 4), abrindo para baixo."
+  }
+];
+
+export const BANCO_LIMITES: Questao[] = [
+  {
+    "id": "limites-1",
+    "prompt": "lim (x → 2) (3x + 1) vale…",
+    "options": [
+      "9",
+      "4",
+      "14",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Função contínua: substitua x por 2: 7."
+  },
+  {
+    "id": "limites-2",
+    "prompt": "lim (x → 4) (2x − 5) vale…",
+    "options": [
+      "5",
+      "0",
+      "3",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Função contínua: substitua x por 4: 3."
+  },
+  {
+    "id": "limites-3",
+    "prompt": "lim (x → 3) (−1x + 7) vale…",
+    "options": [
+      "6",
+      "4",
+      "1",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "Função contínua: substitua x por 3: 4."
+  },
+  {
+    "id": "limites-4",
+    "prompt": "lim (x → −2) (5x + 0) vale…",
+    "options": [
+      "−10",
+      "−8",
+      "−13",
+      "−3"
+    ],
+    "answer": 0,
+    "explanation": "Função contínua: substitua x por −2: −10."
+  },
+  {
+    "id": "limites-5",
+    "prompt": "lim (x → 1) (4x + 3) vale…",
+    "options": [
+      "9",
+      "4",
+      "14",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Função contínua: substitua x por 1: 7."
+  },
+  {
+    "id": "limites-6",
+    "prompt": "lim (x → −1) (−3x + 2) vale…",
+    "options": [
+      "7",
+      "2",
+      "5",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Função contínua: substitua x por −1: 5."
+  },
+  {
+    "id": "limites-7",
+    "prompt": "lim (x → 1) (x² − 1)/(x − 1) vale…",
+    "options": [
+      "4",
+      "2",
+      "−1",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Fatorando: (x−1)(x+1)/(x−1) = x+1, que tende a 2."
+  },
+  {
+    "id": "limites-8",
+    "prompt": "lim (x → 3) (x² − 9)/(x − 3) vale…",
+    "options": [
+      "6",
+      "8",
+      "3",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "Fatorando: (x−3)(x+3)/(x−3) = x+3, que tende a 6."
+  },
+  {
+    "id": "limites-9",
+    "prompt": "lim (x → 2) (x² − 4)/(x − 2) vale…",
+    "options": [
+      "6",
+      "1",
+      "9",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Fatorando: (x−2)(x+2)/(x−2) = x+2, que tende a 4."
+  },
+  {
+    "id": "limites-10",
+    "prompt": "lim (x → 4) (x² − 16)/(x − 4) vale…",
+    "options": [
+      "10",
+      "5",
+      "8",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "Fatorando: (x−4)(x+4)/(x−4) = x+4, que tende a 8."
+  },
+  {
+    "id": "limites-11",
+    "prompt": "lim (x → −2) (x² − 4)/(x − −2) vale…",
+    "options": [
+      "−2",
+      "−4",
+      "−7",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "Fatorando: (x−−2)(x+−2)/(x−−2) = x+−2, que tende a −4."
+  },
+  {
+    "id": "limites-12",
+    "prompt": "lim (x → 5) (x² − 25)/(x − 5) vale…",
+    "options": [
+      "10",
+      "12",
+      "7",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "Fatorando: (x−5)(x+5)/(x−5) = x+5, que tende a 10."
+  },
+  {
+    "id": "limites-13",
+    "prompt": "lim (x → 0) 5x/x vale…",
+    "options": [
+      "0",
+      "1",
+      "Não existe",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Para x ≠ 0, 5x/x = 5; o limite é 5."
+  },
+  {
+    "id": "limites-14",
+    "prompt": "lim (x → 0) 7x/x vale…",
+    "options": [
+      "0",
+      "1",
+      "7",
+      "Não existe"
+    ],
+    "answer": 2,
+    "explanation": "Para x ≠ 0, 7x/x = 7; o limite é 7."
+  },
+  {
+    "id": "limites-15",
+    "prompt": "lim (x → 0) −3x/x vale…",
+    "options": [
+      "0",
+      "−3",
+      "1",
+      "Não existe"
+    ],
+    "answer": 1,
+    "explanation": "Para x ≠ 0, −3x/x = −3; o limite é −3."
+  },
+  {
+    "id": "limites-16",
+    "prompt": "lim (x → 0) 4x/x vale…",
+    "options": [
+      "4",
+      "0",
+      "1",
+      "Não existe"
+    ],
+    "answer": 0,
+    "explanation": "Para x ≠ 0, 4x/x = 4; o limite é 4."
+  },
+  {
+    "id": "limites-17",
+    "prompt": "lim (x → 2) (x² − 2x − 3) vale…",
+    "options": [
+      "−1",
+      "−6",
+      "4",
+      "−3"
+    ],
+    "answer": 3,
+    "explanation": "Substitua x por 2: 4 − 4 − 3 = −3."
+  },
+  {
+    "id": "limites-18",
+    "prompt": "lim (x → 3) (x² − 2x + 1) vale…",
+    "options": [
+      "6",
+      "1",
+      "4",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "Substitua x por 3: 9 − 6 + 1 = 4."
+  },
+  {
+    "id": "limites-19",
+    "prompt": "lim (x → −1) (x² − 2x + 4) vale…",
+    "options": [
+      "9",
+      "7",
+      "4",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "Substitua x por −1: 1 − -2 + 4 = 7."
+  },
+  {
+    "id": "limites-20",
+    "prompt": "lim (x → 0) (x² − 2x + 5) vale…",
+    "options": [
+      "5",
+      "7",
+      "2",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Substitua x por 0: 0 − 0 + 5 = 5."
+  },
+  {
+    "id": "limites-21",
+    "prompt": "O limite de f(x) quando x → a fala sobre…",
+    "options": [
+      "Só o valor em a",
+      "O domínio inteiro",
+      "A derivada",
+      "O comportamento perto de a"
+    ],
+    "answer": 3,
+    "explanation": "Limite é aproximação, não necessariamente o valor no ponto."
+  },
+  {
+    "id": "limites-22",
+    "prompt": "Se os limites laterais são diferentes, o limite…",
+    "options": [
+      "É a média dos dois",
+      "É o da esquerda",
+      "Não existe",
+      "É zero"
+    ],
+    "answer": 2,
+    "explanation": "Regra de ouro: os dois lados precisam concordar."
+  },
+  {
+    "id": "limites-23",
+    "prompt": "Se f(1) não existe, mas f(x) → 2 quando x → 1, o limite é…",
+    "options": [
+      "Não existe",
+      "2",
+      "1",
+      "Infinito"
+    ],
+    "answer": 1,
+    "explanation": "O buraco no ponto não impede o limite."
+  },
+  {
+    "id": "limites-24",
+    "prompt": "Na notação lim (x → 1) f(x) = 2, o número 2 é…",
+    "options": [
+      "O valor para o qual f(x) se aproxima",
+      "O valor de x",
+      "f(1) obrigatoriamente",
+      "A inclinação"
+    ],
+    "answer": 0,
+    "explanation": "É o destino da aproximação."
+  },
+  {
+    "id": "limites-25",
+    "prompt": "lim (x → 2) 7 vale…",
+    "options": [
+      "2",
+      "0",
+      "Não existe",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Constante não muda: o limite é ela mesma."
+  },
+  {
+    "id": "limites-26",
+    "prompt": "Para calcular limite de polinômio em um ponto, basta…",
+    "options": [
+      "Derivar",
+      "Integrar",
+      "Substituir o valor",
+      "Fatorar sempre"
+    ],
+    "answer": 2,
+    "explanation": "Polinômios são contínuos em todo ponto."
+  },
+  {
+    "id": "limites-27",
+    "prompt": "Se pela esquerda f(x) → 4 e pela direita f(x) → 4, o limite é…",
+    "options": [
+      "8",
+      "4",
+      "Não existe",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "Laterais concordando: limite existe e vale 4."
+  },
+  {
+    "id": "limites-28",
+    "prompt": "O limite lateral pela esquerda considera x…",
+    "options": [
+      "Menores que o ponto, se aproximando",
+      "Maiores que o ponto",
+      "Iguais ao ponto",
+      "Negativos apenas"
+    ],
+    "answer": 0,
+    "explanation": "Esquerda = valores um pouco menores."
+  },
+  {
+    "id": "limites-29",
+    "prompt": "Quando o denominador zera e o numerador não, perto do ponto a função tende a…",
+    "options": [
+      "Zero",
+      "Um",
+      "O numerador",
+      "Infinito (em módulo)"
+    ],
+    "answer": 3,
+    "explanation": "Dividir por algo cada vez menor explode o resultado."
+  },
+  {
+    "id": "limites-30",
+    "prompt": "lim (x → 0) x² vale…",
+    "options": [
+      "1",
+      "Não existe",
+      "0",
+      "Infinito"
+    ],
+    "answer": 2,
+    "explanation": "x² fica cada vez menor perto de 0."
+  }
+];
+
+export const BANCO_CONTINUIDADE: Questao[] = [
+  {
+    "id": "continuidade-1",
+    "prompt": "f(x) = x² é contínua em x = 2?",
+    "options": [
+      "Não: há um buraco",
+      "Não: há um salto",
+      "Só se a = 0",
+      "Sim: as três condições valem"
+    ],
+    "answer": 3,
+    "explanation": "f(2) = 4, o limite é 4 e eles coincidem."
+  },
+  {
+    "id": "continuidade-2",
+    "prompt": "f(x) = x² é contínua em x = 3?",
+    "options": [
+      "Não: há um buraco",
+      "Não: há um salto",
+      "Sim: as três condições valem",
+      "Só se a = 0"
+    ],
+    "answer": 2,
+    "explanation": "f(3) = 9, o limite é 9 e eles coincidem."
+  },
+  {
+    "id": "continuidade-3",
+    "prompt": "f(x) = x² é contínua em x = −1?",
+    "options": [
+      "Não: há um buraco",
+      "Sim: as três condições valem",
+      "Não: há um salto",
+      "Só se a = 0"
+    ],
+    "answer": 1,
+    "explanation": "f(−1) = 1, o limite é 1 e eles coincidem."
+  },
+  {
+    "id": "continuidade-4",
+    "prompt": "f(x) = x² é contínua em x = 0?",
+    "options": [
+      "Sim: as três condições valem",
+      "Não: há um buraco",
+      "Não: há um salto",
+      "Só se a = 0"
+    ],
+    "answer": 0,
+    "explanation": "f(0) = 0, o limite é 0 e eles coincidem."
+  },
+  {
+    "id": "continuidade-5",
+    "prompt": "f(x) = x² é contínua em x = 5?",
+    "options": [
+      "Não: há um buraco",
+      "Não: há um salto",
+      "Só se a = 0",
+      "Sim: as três condições valem"
+    ],
+    "answer": 3,
+    "explanation": "f(5) = 25, o limite é 25 e eles coincidem."
+  },
+  {
+    "id": "continuidade-6",
+    "prompt": "Para tampar o buraco de f(x) = (x² − 4)/(x − 2) em x = 2, devemos definir f(2) = …",
+    "options": [
+      "2",
+      "7",
+      "4",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "O limite ali é 4; definindo f(2) = 4, as três condições passam a valer."
+  },
+  {
+    "id": "continuidade-7",
+    "prompt": "Para tampar o buraco de f(x) = (x² − 16)/(x − 4) em x = 4, devemos definir f(4) = …",
+    "options": [
+      "4",
+      "8",
+      "11",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "O limite ali é 8; definindo f(4) = 8, as três condições passam a valer."
+  },
+  {
+    "id": "continuidade-8",
+    "prompt": "Para tampar o buraco de f(x) = (x² − 25)/(x − 5) em x = 5, devemos definir f(5) = …",
+    "options": [
+      "10",
+      "5",
+      "13",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "O limite ali é 10; definindo f(5) = 10, as três condições passam a valer."
+  },
+  {
+    "id": "continuidade-9",
+    "prompt": "Para tampar o buraco de f(x) = (x² − 36)/(x − 6) em x = 6, devemos definir f(6) = …",
+    "options": [
+      "6",
+      "15",
+      "9",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "O limite ali é 12; definindo f(6) = 12, as três condições passam a valer."
+  },
+  {
+    "id": "continuidade-10",
+    "prompt": "Se os laterais em x = 1 valem 1 e 3, a função ali tem…",
+    "options": [
+      "Continuidade",
+      "Buraco removível",
+      "Descontinuidade de salto",
+      "Assíntota"
+    ],
+    "answer": 2,
+    "explanation": "Laterais diferentes = salto."
+  },
+  {
+    "id": "continuidade-11",
+    "prompt": "Se os laterais em x = 1 valem 2 e 5, a função ali tem…",
+    "options": [
+      "Continuidade",
+      "Descontinuidade de salto",
+      "Buraco removível",
+      "Assíntota"
+    ],
+    "answer": 1,
+    "explanation": "Laterais diferentes = salto."
+  },
+  {
+    "id": "continuidade-12",
+    "prompt": "Se os laterais em x = 1 valem −1 e 2, a função ali tem…",
+    "options": [
+      "Descontinuidade de salto",
+      "Continuidade",
+      "Buraco removível",
+      "Assíntota"
+    ],
+    "answer": 0,
+    "explanation": "Laterais diferentes = salto."
+  },
+  {
+    "id": "continuidade-13",
+    "prompt": "Se os laterais em x = 1 valem 0 e 4, a função ali tem…",
+    "options": [
+      "Continuidade",
+      "Buraco removível",
+      "Assíntota",
+      "Descontinuidade de salto"
+    ],
+    "answer": 3,
+    "explanation": "Laterais diferentes = salto."
+  },
+  {
+    "id": "continuidade-14",
+    "prompt": "A descontinuidade de f(x) = 1/x perto do ponto onde o denominador zera é do tipo…",
+    "options": [
+      "Salto",
+      "Removível",
+      "Infinita (assíntota)",
+      "Não há descontinuidade"
+    ],
+    "answer": 2,
+    "explanation": "A função explode perto desse ponto."
+  },
+  {
+    "id": "continuidade-15",
+    "prompt": "A descontinuidade de f(x) = 1/(x−2) perto do ponto onde o denominador zera é do tipo…",
+    "options": [
+      "Salto",
+      "Infinita (assíntota)",
+      "Removível",
+      "Não há descontinuidade"
+    ],
+    "answer": 1,
+    "explanation": "A função explode perto desse ponto."
+  },
+  {
+    "id": "continuidade-16",
+    "prompt": "A descontinuidade de f(x) = 1/x² perto do ponto onde o denominador zera é do tipo…",
+    "options": [
+      "Infinita (assíntota)",
+      "Salto",
+      "Removível",
+      "Não há descontinuidade"
+    ],
+    "answer": 0,
+    "explanation": "A função explode perto desse ponto."
+  },
+  {
+    "id": "continuidade-17",
+    "prompt": "Se f é contínua em x = 1 e o limite ali é 4, então f(1) vale…",
+    "options": [
+      "1",
+      "7",
+      "0",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Continuidade: limite = f(1), logo f(1) = 4."
+  },
+  {
+    "id": "continuidade-18",
+    "prompt": "Se f é contínua em x = 4 e o limite ali é 7, então f(4) vale…",
+    "options": [
+      "4",
+      "10",
+      "7",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Continuidade: limite = f(4), logo f(4) = 7."
+  },
+  {
+    "id": "continuidade-19",
+    "prompt": "Se f é contínua em x = −2 e o limite ali é 1, então f(−2) vale…",
+    "options": [
+      "−2",
+      "1",
+      "4",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "Continuidade: limite = f(−2), logo f(−2) = 1."
+  },
+  {
+    "id": "continuidade-20",
+    "prompt": "Se f é contínua em x = 7 e o limite ali é 10, então f(7) vale…",
+    "options": [
+      "10",
+      "7",
+      "13",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Continuidade: limite = f(7), logo f(7) = 10."
+  },
+  {
+    "id": "continuidade-21",
+    "prompt": "Continuidade em um ponto exige quantas condições?",
+    "options": [
+      "Uma",
+      "Duas",
+      "Quatro",
+      "Três"
+    ],
+    "answer": 3,
+    "explanation": "f(a) existe, limite existe e limite = f(a)."
+  },
+  {
+    "id": "continuidade-22",
+    "prompt": "Se o limite existe mas f(a) não existe, há…",
+    "options": [
+      "Salto",
+      "Continuidade",
+      "Buraco (removível)",
+      "Assíntota"
+    ],
+    "answer": 2,
+    "explanation": "Falta o ponto: descontinuidade removível."
+  },
+  {
+    "id": "continuidade-23",
+    "prompt": "Se o limite é 5 e f(a) = 3, a função…",
+    "options": [
+      "É contínua",
+      "Não é contínua em a",
+      "Tem assíntota",
+      "Não tem limite"
+    ],
+    "answer": 1,
+    "explanation": "Falha a terceira condição: limite ≠ f(a)."
+  },
+  {
+    "id": "continuidade-24",
+    "prompt": "Desenhar sem tirar o lápis do papel descreve…",
+    "options": [
+      "Continuidade",
+      "Derivada",
+      "Integral",
+      "Domínio"
+    ],
+    "answer": 0,
+    "explanation": "Gráfico sem interrupção = função contínua."
+  },
+  {
+    "id": "continuidade-25",
+    "prompt": "f(x) = x + 1 é contínua…",
+    "options": [
+      "Só em x = 0",
+      "Em nenhum ponto",
+      "Só para x > 0",
+      "Em todos os pontos"
+    ],
+    "answer": 3,
+    "explanation": "Retas são contínuas em tudo."
+  },
+  {
+    "id": "continuidade-26",
+    "prompt": "Polinômios são contínuos…",
+    "options": [
+      "Só nas raízes",
+      "Só no vértice",
+      "Em todos os pontos",
+      "Em nenhum"
+    ],
+    "answer": 2,
+    "explanation": "Toda função polinomial é contínua em ℝ."
+  },
+  {
+    "id": "continuidade-27",
+    "prompt": "Se f é contínua em a, então lim (x → a) f(x) é…",
+    "options": [
+      "0",
+      "f(a)",
+      "Infinito",
+      "Não existe"
+    ],
+    "answer": 1,
+    "explanation": "É a terceira condição."
+  },
+  {
+    "id": "continuidade-28",
+    "prompt": "Uma descontinuidade removível pode ser corrigida…",
+    "options": [
+      "Redefinindo f no ponto",
+      "Derivando",
+      "Integrando",
+      "Mudando o domínio inteiro"
+    ],
+    "answer": 0,
+    "explanation": "Basta tampar o buraco com o valor do limite."
+  },
+  {
+    "id": "continuidade-29",
+    "prompt": "No salto, o problema é que…",
+    "options": [
+      "f(a) não existe",
+      "A função explode",
+      "O limite é infinito",
+      "Os limites laterais diferem"
+    ],
+    "answer": 3,
+    "explanation": "Laterais diferentes impedem o limite de existir."
+  },
+  {
+    "id": "continuidade-30",
+    "prompt": "Se f(a) existe e o limite existe, mas são diferentes, o gráfico tem…",
+    "options": [
+      "Uma assíntota",
+      "Continuidade",
+      "Um ponto deslocado da curva",
+      "Um salto infinito"
+    ],
+    "answer": 2,
+    "explanation": "O ponto está fora do caminho da curva."
+  }
+];
+
+export const BANCO_DERIVADAS: Questao[] = [
+  {
+    "id": "derivadas-1",
+    "prompt": "A derivada de f(x) = x^2 é…",
+    "options": [
+      "x^1",
+      "2x^2",
+      "1x^2",
+      "2x"
+    ],
+    "answer": 3,
+    "explanation": "Regra da potência: expoente desce e diminui 1."
+  },
+  {
+    "id": "derivadas-2",
+    "prompt": "A derivada de f(x) = x^3 é…",
+    "options": [
+      "x^2",
+      "3x^3",
+      "3x^2",
+      "2x^3"
+    ],
+    "answer": 2,
+    "explanation": "Regra da potência: expoente desce e diminui 1."
+  },
+  {
+    "id": "derivadas-3",
+    "prompt": "A derivada de f(x) = x^5 é…",
+    "options": [
+      "x^4",
+      "5x^4",
+      "5x^5",
+      "4x^5"
+    ],
+    "answer": 1,
+    "explanation": "Regra da potência: expoente desce e diminui 1."
+  },
+  {
+    "id": "derivadas-4",
+    "prompt": "A derivada de f(x) = x^10 é…",
+    "options": [
+      "10x^9",
+      "x^9",
+      "10x^10",
+      "9x^10"
+    ],
+    "answer": 0,
+    "explanation": "Regra da potência: expoente desce e diminui 1."
+  },
+  {
+    "id": "derivadas-5",
+    "prompt": "Se f(x) = 2x², quanto é f'(3)?",
+    "options": [
+      "14",
+      "9",
+      "19",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "f'(x) = 4x, logo f'(3) = 12."
+  },
+  {
+    "id": "derivadas-6",
+    "prompt": "Se f(x) = 3x², quanto é f'(2)?",
+    "options": [
+      "14",
+      "9",
+      "12",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "f'(x) = 6x, logo f'(2) = 12."
+  },
+  {
+    "id": "derivadas-7",
+    "prompt": "Se f(x) = 1x², quanto é f'(5)?",
+    "options": [
+      "12",
+      "10",
+      "7",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "f'(x) = 2x, logo f'(5) = 10."
+  },
+  {
+    "id": "derivadas-8",
+    "prompt": "Se f(x) = 4x², quanto é f'(−1)?",
+    "options": [
+      "−8",
+      "−6",
+      "−11",
+      "−1"
+    ],
+    "answer": 0,
+    "explanation": "f'(x) = 8x, logo f'(−1) = −8."
+  },
+  {
+    "id": "derivadas-9",
+    "prompt": "A derivada de f(x) = 7 é…",
+    "options": [
+      "7",
+      "1",
+      "x",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "Constante não muda: taxa de variação zero."
+  },
+  {
+    "id": "derivadas-10",
+    "prompt": "A derivada de f(x) = −3 é…",
+    "options": [
+      "−3",
+      "1",
+      "0",
+      "x"
+    ],
+    "answer": 2,
+    "explanation": "Constante não muda: taxa de variação zero."
+  },
+  {
+    "id": "derivadas-11",
+    "prompt": "A derivada de f(x) = 9 é…",
+    "options": [
+      "9",
+      "0",
+      "1",
+      "x"
+    ],
+    "answer": 1,
+    "explanation": "Constante não muda: taxa de variação zero."
+  },
+  {
+    "id": "derivadas-12",
+    "prompt": "A derivada de f(x) = 12 é…",
+    "options": [
+      "0",
+      "12",
+      "1",
+      "x"
+    ],
+    "answer": 0,
+    "explanation": "Constante não muda: taxa de variação zero."
+  },
+  {
+    "id": "derivadas-13",
+    "prompt": "Posição s(t) = t². A velocidade em t = 3 é…",
+    "options": [
+      "9 m/s",
+      "3 m/s",
+      "2 m/s",
+      "6 m/s"
+    ],
+    "answer": 3,
+    "explanation": "Velocidade é a derivada da posição: 2t = 6 m/s."
+  },
+  {
+    "id": "derivadas-14",
+    "prompt": "Posição s(t) = t². A velocidade em t = 4 é…",
+    "options": [
+      "16 m/s",
+      "4 m/s",
+      "8 m/s",
+      "2 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Velocidade é a derivada da posição: 2t = 8 m/s."
+  },
+  {
+    "id": "derivadas-15",
+    "prompt": "Posição s(t) = t². A velocidade em t = 5 é…",
+    "options": [
+      "25 m/s",
+      "10 m/s",
+      "5 m/s",
+      "2 m/s"
+    ],
+    "answer": 1,
+    "explanation": "Velocidade é a derivada da posição: 2t = 10 m/s."
+  },
+  {
+    "id": "derivadas-16",
+    "prompt": "Posição s(t) = t². A velocidade em t = 6 é…",
+    "options": [
+      "12 m/s",
+      "36 m/s",
+      "6 m/s",
+      "2 m/s"
+    ],
+    "answer": 0,
+    "explanation": "Velocidade é a derivada da posição: 2t = 12 m/s."
+  },
+  {
+    "id": "derivadas-17",
+    "prompt": "A derivada de f(x) = 3x + 2 é…",
+    "options": [
+      "2",
+      "3x",
+      "0",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "A derivada da reta é a própria inclinação."
+  },
+  {
+    "id": "derivadas-18",
+    "prompt": "A derivada de f(x) = −2x + 5 é…",
+    "options": [
+      "5",
+      "−2x",
+      "−2",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "A derivada da reta é a própria inclinação."
+  },
+  {
+    "id": "derivadas-19",
+    "prompt": "A derivada de f(x) = 5x − 1 é…",
+    "options": [
+      "−1",
+      "5",
+      "5x",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "A derivada da reta é a própria inclinação."
+  },
+  {
+    "id": "derivadas-20",
+    "prompt": "A derivada de f(x) = 1x + 7 é…",
+    "options": [
+      "1",
+      "7",
+      "1x",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "A derivada da reta é a própria inclinação."
+  },
+  {
+    "id": "derivadas-21",
+    "prompt": "A derivada em um ponto é, no gráfico…",
+    "options": [
+      "A altura da curva",
+      "A área sob a curva",
+      "O domínio",
+      "A inclinação da reta tangente"
+    ],
+    "answer": 3,
+    "explanation": "É a inclinação da tangente naquele ponto."
+  },
+  {
+    "id": "derivadas-22",
+    "prompt": "Se a derivada é positiva em um trecho, a função está…",
+    "options": [
+      "Decrescendo",
+      "Constante",
+      "Crescendo",
+      "Descontínua"
+    ],
+    "answer": 2,
+    "explanation": "Inclinação positiva: a curva sobe."
+  },
+  {
+    "id": "derivadas-23",
+    "prompt": "Se a derivada é negativa, a função está…",
+    "options": [
+      "Crescendo",
+      "Decrescendo",
+      "Constante",
+      "No máximo"
+    ],
+    "answer": 1,
+    "explanation": "Inclinação negativa: a curva desce."
+  },
+  {
+    "id": "derivadas-24",
+    "prompt": "No topo de uma curva suave, a derivada vale…",
+    "options": [
+      "0",
+      "1",
+      "Infinito",
+      "Não existe"
+    ],
+    "answer": 0,
+    "explanation": "Tangente horizontal: inclinação zero."
+  },
+  {
+    "id": "derivadas-25",
+    "prompt": "A definição da derivada usa…",
+    "options": [
+      "Uma soma infinita",
+      "Uma integral",
+      "Pitágoras",
+      "Um limite de taxas médias"
+    ],
+    "answer": 3,
+    "explanation": "Limite de [f(x+h) − f(x)]/h com h → 0."
+  },
+  {
+    "id": "derivadas-26",
+    "prompt": "A derivada mede…",
+    "options": [
+      "Área acumulada",
+      "Valor médio",
+      "Taxa instantânea de variação",
+      "Distância total"
+    ],
+    "answer": 2,
+    "explanation": "É o velocímetro, não a velocidade média."
+  },
+  {
+    "id": "derivadas-27",
+    "prompt": "Se f'(2) = 4, perto de x = 2 a função sobe aproximadamente…",
+    "options": [
+      "2 para cada 1",
+      "4 para cada 1 que x avança",
+      "1 para cada 4",
+      "Nada"
+    ],
+    "answer": 1,
+    "explanation": "A inclinação local é 4."
+  },
+  {
+    "id": "derivadas-28",
+    "prompt": "A derivada de x é…",
+    "options": [
+      "1",
+      "0",
+      "x",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "A reta y = x tem inclinação 1."
+  },
+  {
+    "id": "derivadas-29",
+    "prompt": "Velocidade é a derivada de…",
+    "options": [
+      "Aceleração",
+      "Distância total",
+      "Tempo",
+      "Posição"
+    ],
+    "answer": 3,
+    "explanation": "s'(t) é a velocidade instantânea."
+  },
+  {
+    "id": "derivadas-30",
+    "prompt": "Aceleração é a derivada de…",
+    "options": [
+      "Posição",
+      "Tempo",
+      "Velocidade",
+      "Massa"
+    ],
+    "answer": 2,
+    "explanation": "v'(t) é a aceleração."
+  }
+];
+
+export const BANCO_INTEGRAIS: Questao[] = [
+  {
+    "id": "integrais-1",
+    "prompt": "∫ x^1 dx é igual a…",
+    "options": [
+      "1x^0 + C",
+      "x^2 + C",
+      "x^1/1 + C",
+      "x^2/2 + C"
+    ],
+    "answer": 3,
+    "explanation": "Expoente aumenta 1 e divide por ele, mais o C."
+  },
+  {
+    "id": "integrais-2",
+    "prompt": "∫ x^2 dx é igual a…",
+    "options": [
+      "2x^1 + C",
+      "x^3 + C",
+      "x^3/3 + C",
+      "x^2/2 + C"
+    ],
+    "answer": 2,
+    "explanation": "Expoente aumenta 1 e divide por ele, mais o C."
+  },
+  {
+    "id": "integrais-3",
+    "prompt": "∫ x^3 dx é igual a…",
+    "options": [
+      "3x^2 + C",
+      "x^4/4 + C",
+      "x^4 + C",
+      "x^3/3 + C"
+    ],
+    "answer": 1,
+    "explanation": "Expoente aumenta 1 e divide por ele, mais o C."
+  },
+  {
+    "id": "integrais-4",
+    "prompt": "∫ x^4 dx é igual a…",
+    "options": [
+      "x^5/5 + C",
+      "4x^3 + C",
+      "x^5 + C",
+      "x^4/4 + C"
+    ],
+    "answer": 0,
+    "explanation": "Expoente aumenta 1 e divide por ele, mais o C."
+  },
+  {
+    "id": "integrais-5",
+    "prompt": "∫ x^5 dx é igual a…",
+    "options": [
+      "5x^4 + C",
+      "x^6 + C",
+      "x^5/5 + C",
+      "x^6/6 + C"
+    ],
+    "answer": 3,
+    "explanation": "Expoente aumenta 1 e divide por ele, mais o C."
+  },
+  {
+    "id": "integrais-6",
+    "prompt": "∫ x^9 dx é igual a…",
+    "options": [
+      "9x^8 + C",
+      "x^10 + C",
+      "x^10/10 + C",
+      "x^9/9 + C"
+    ],
+    "answer": 2,
+    "explanation": "Expoente aumenta 1 e divide por ele, mais o C."
+  },
+  {
+    "id": "integrais-7",
+    "prompt": "∫ 2 dx é igual a…",
+    "options": [
+      "2 + C",
+      "2x + C",
+      "0",
+      "x^2 + C"
+    ],
+    "answer": 1,
+    "explanation": "A antiderivada da constante 2 é 2x + C."
+  },
+  {
+    "id": "integrais-8",
+    "prompt": "∫ 3 dx é igual a…",
+    "options": [
+      "3x + C",
+      "3 + C",
+      "0",
+      "x^3 + C"
+    ],
+    "answer": 0,
+    "explanation": "A antiderivada da constante 3 é 3x + C."
+  },
+  {
+    "id": "integrais-9",
+    "prompt": "∫ 5 dx é igual a…",
+    "options": [
+      "5 + C",
+      "0",
+      "x^5 + C",
+      "5x + C"
+    ],
+    "answer": 3,
+    "explanation": "A antiderivada da constante 5 é 5x + C."
+  },
+  {
+    "id": "integrais-10",
+    "prompt": "∫ −4 dx é igual a…",
+    "options": [
+      "−4 + C",
+      "0",
+      "−4x + C",
+      "x + C"
+    ],
+    "answer": 2,
+    "explanation": "A antiderivada da constante −4 é −4x + C."
+  },
+  {
+    "id": "integrais-11",
+    "prompt": "∫ de 0 a 2 de x² dx vale…",
+    "options": [
+      "4",
+      "8/3",
+      "8",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "F(x) = x³/3; F(2) − F(0) = 8/3."
+  },
+  {
+    "id": "integrais-12",
+    "prompt": "∫ de 0 a 3 de x² dx vale…",
+    "options": [
+      "27/3",
+      "9",
+      "27",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "F(x) = x³/3; F(3) − F(0) = 27/3."
+  },
+  {
+    "id": "integrais-13",
+    "prompt": "∫ de 0 a 4 de x² dx vale…",
+    "options": [
+      "16",
+      "64",
+      "4",
+      "64/3"
+    ],
+    "answer": 3,
+    "explanation": "F(x) = x³/3; F(4) − F(0) = 64/3."
+  },
+  {
+    "id": "integrais-14",
+    "prompt": "∫ de 0 a 1 de 2x dx vale…",
+    "options": [
+      "3",
+      "6",
+      "1",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Antiderivada 1x²; avaliando de 0 a 1: 1."
+  },
+  {
+    "id": "integrais-15",
+    "prompt": "∫ de 0 a 2 de 4x dx vale…",
+    "options": [
+      "10",
+      "8",
+      "13",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "Antiderivada 2x²; avaliando de 0 a 2: 8."
+  },
+  {
+    "id": "integrais-16",
+    "prompt": "∫ de 0 a 1 de 6x dx vale…",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Antiderivada 3x²; avaliando de 0 a 1: 3."
+  },
+  {
+    "id": "integrais-17",
+    "prompt": "∫ de 0 a 3 de 2x dx vale…",
+    "options": [
+      "11",
+      "14",
+      "18",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Antiderivada 1x²; avaliando de 0 a 3: 9."
+  },
+  {
+    "id": "integrais-18",
+    "prompt": "Qual função tem derivada 2x^1?",
+    "options": [
+      "2x^2 + C",
+      "x^1 + C",
+      "x^2 + C",
+      "1x^0 + C"
+    ],
+    "answer": 2,
+    "explanation": "Derivando x^2 + C, volta 2x^1."
+  },
+  {
+    "id": "integrais-19",
+    "prompt": "Qual função tem derivada 3x^2?",
+    "options": [
+      "3x^3 + C",
+      "x^3 + C",
+      "x^2 + C",
+      "2x^1 + C"
+    ],
+    "answer": 1,
+    "explanation": "Derivando x^3 + C, volta 3x^2."
+  },
+  {
+    "id": "integrais-20",
+    "prompt": "Qual função tem derivada 4x^3?",
+    "options": [
+      "x^4 + C",
+      "4x^4 + C",
+      "x^3 + C",
+      "3x^2 + C"
+    ],
+    "answer": 0,
+    "explanation": "Derivando x^4 + C, volta 4x^3."
+  },
+  {
+    "id": "integrais-21",
+    "prompt": "O + C existe porque…",
+    "options": [
+      "É enfeite",
+      "Toda função tem constante",
+      "O limite exige",
+      "Constantes somem ao derivar"
+    ],
+    "answer": 3,
+    "explanation": "A antiderivada é uma família de funções."
+  },
+  {
+    "id": "integrais-22",
+    "prompt": "A integral definida representa…",
+    "options": [
+      "A inclinação da tangente",
+      "O comprimento da curva",
+      "A área sob a curva",
+      "O ponto máximo"
+    ],
+    "answer": 2,
+    "explanation": "Soma das fatias entre a curva e o eixo x."
+  },
+  {
+    "id": "integrais-23",
+    "prompt": "Pelo Teorema Fundamental, ∫ de a até b de f(x) dx é…",
+    "options": [
+      "F(a) − F(b)",
+      "F(b) − F(a)",
+      "F(b) + F(a)",
+      "f(b) − f(a)"
+    ],
+    "answer": 1,
+    "explanation": "Antiderivada no fim menos no início."
+  },
+  {
+    "id": "integrais-24",
+    "prompt": "Derivada e integral são…",
+    "options": [
+      "Operações inversas",
+      "A mesma coisa",
+      "Sem relação",
+      "Só para polinômios"
+    ],
+    "answer": 0,
+    "explanation": "Uma desfaz a outra, a menos da constante."
+  },
+  {
+    "id": "integrais-25",
+    "prompt": "∫ de a até a de f(x) dx vale…",
+    "options": [
+      "f(a)",
+      "1",
+      "Infinito",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "Intervalo de largura zero: área zero."
+  },
+  {
+    "id": "integrais-26",
+    "prompt": "Se f(x) ≥ 0, a integral definida de a até b (a<b) é…",
+    "options": [
+      "Negativa",
+      "Sempre 1",
+      "Maior ou igual a zero",
+      "Indefinida"
+    ],
+    "answer": 2,
+    "explanation": "Área acima do eixo x não é negativa."
+  },
+  {
+    "id": "integrais-27",
+    "prompt": "A integral indefinida resulta em…",
+    "options": [
+      "Um número",
+      "Uma família de funções",
+      "Um ponto",
+      "Uma reta sempre"
+    ],
+    "answer": 1,
+    "explanation": "Por isso o + C."
+  },
+  {
+    "id": "integrais-28",
+    "prompt": "A integral definida resulta em…",
+    "options": [
+      "Um número",
+      "Uma função",
+      "Uma família",
+      "Um gráfico"
+    ],
+    "answer": 0,
+    "explanation": "É a área: um valor."
+  },
+  {
+    "id": "integrais-29",
+    "prompt": "∫ (f(x) + g(x)) dx é igual a…",
+    "options": [
+      "∫ f(x) dx · ∫ g(x) dx",
+      "f(x) + g(x)",
+      "0",
+      "∫ f(x) dx + ∫ g(x) dx"
+    ],
+    "answer": 3,
+    "explanation": "A integral separa somas."
+  },
+  {
+    "id": "integrais-30",
+    "prompt": "Acumular velocidade ao longo do tempo dá…",
+    "options": [
+      "Aceleração",
+      "Posição inicial",
+      "Deslocamento",
+      "Tempo total"
+    ],
+    "answer": 2,
+    "explanation": "Integral da velocidade é a variação da posição."
+  }
+];

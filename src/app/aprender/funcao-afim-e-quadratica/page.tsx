@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ProtecaoAula from "@/components/progresso/ProtecaoAula";
 
 export const metadata: Metadata = {
   title: "Função afim e quadrática: reta e parábola",
@@ -118,6 +119,7 @@ function ParabolaGraph() {
 
 export default function FuncaoAfimQuadraticaPage() {
   return (
+    <ProtecaoAula aulaId="funcao-afim-e-quadratica">
     <article className="mx-auto max-w-[1120px] px-4 py-12 sm:px-6 lg:py-16">
       <nav aria-label="Você está aqui" className="text-sm text-texto-secundario">
         <Link href="/aprender" className="font-medium text-primaria hover:underline">
@@ -344,5 +346,6 @@ export default function FuncaoAfimQuadraticaPage() {
         </section>
       </div>
     </article>
+    </ProtecaoAula>
   );
 }

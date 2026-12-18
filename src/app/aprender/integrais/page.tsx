@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ProtecaoAula from "@/components/progresso/ProtecaoAula";
 
 export const metadata: Metadata = {
   title: "Integrais: a área sob a curva",
@@ -117,6 +118,7 @@ function AreaGraph() {
 
 export default function IntegraisPage() {
   return (
+    <ProtecaoAula aulaId="integrais">
     <article className="mx-auto max-w-[1120px] px-4 py-12 sm:px-6 lg:py-16">
       <nav aria-label="Você está aqui" className="text-sm text-texto-secundario">
         <Link href="/aprender" className="font-medium text-primaria hover:underline">
@@ -336,5 +338,6 @@ export default function IntegraisPage() {
         </section>
       </div>
     </article>
+    </ProtecaoAula>
   );
 }
