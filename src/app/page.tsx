@@ -61,7 +61,11 @@ function FunctionGraph() {
           stroke="#06b6d4"
           strokeWidth="4"
           strokeLinecap="round"
+          className="anim-draw"
         />
+        <circle r="7" fill="#ffffff" stroke="#06b6d4" strokeWidth="3">
+          <animateMotion dur="5s" repeatCount="indefinite" path="M 70 40 Q 260 640 450 40" />
+        </circle>
         <circle cx="260" cy="340" r="6" fill="#2563eb" stroke="#e6edf7" strokeWidth="2" />
         <circle cx="340" cy="250" r="5" fill="#06b6d4" />
         <circle cx="180" cy="250" r="5" fill="#06b6d4" />
@@ -85,7 +89,7 @@ export default function Home() {
     <>
       <section className="bg-profundo text-texto-claro">
         <div className="mx-auto grid max-w-[1120px] items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-24">
-          <div>
+          <div className="anim-fade-up">
             <p className="font-medium uppercase tracking-[0.18em] text-ciano">
               Matemática no navegador e no Android
             </p>
@@ -132,7 +136,7 @@ export default function Home() {
             {highlights.map((item) => (
               <article
                 key={item.title}
-                className="flex flex-col rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)]"
+                className="anim-fade-up flex flex-col rounded-2xl border border-borda bg-superficie p-6 shadow-[0_1px_3px_rgba(16,24,40,0.06)] transition-transform hover:-translate-y-1"
               >
                 <h3 className="text-xl font-bold text-texto">{item.title}</h3>
                 <p className="mt-3 flex-1 leading-relaxed text-texto-secundario">

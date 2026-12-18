@@ -42,12 +42,19 @@ export default function AprenderPage() {
             <li>✓ Conceito e notação, sem jargão desnecessário</li>
             <li>✓ Exemplo resolvido com tabela e gráfico</li>
             <li>✓ Três exercícios com gabarito revelável</li>
+            <li>✓ Atividades interativas com feedback imediato</li>
           </ul>
           <Link
             href="/aprender/funcoes"
             className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover"
           >
             Começar a aula
+          </Link>
+          <Link
+            href="/aprender/funcoes/atividades"
+            className="ml-3 mt-7 inline-flex min-h-12 items-center rounded-xl border border-primaria px-6 font-medium text-primaria transition-colors hover:bg-primaria hover:text-white"
+          >
+            Fazer atividades
           </Link>
         </div>
 

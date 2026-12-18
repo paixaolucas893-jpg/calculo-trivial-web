@@ -96,8 +96,8 @@ function LineGraph() {
         <rect width="560" height="420" fill="url(#grade-aula)" />
         <line x1="20" y1="340" x2="540" y2="340" stroke="#475467" strokeWidth="1.5" />
         <line x1="140" y1="20" x2="140" y2="400" stroke="#475467" strokeWidth="1.5" />
-        <line x1="5" y1="400" x2="455" y2="20" stroke="#2563eb" strokeWidth="4" strokeLinecap="round" />
-        {tableRows.map((row) => (
+        <line x1="5" y1="400" x2="455" y2="20" stroke="#2563eb" strokeWidth="4" strokeLinecap="round" className="anim-draw" />
+        {tableRows.map((row, index) => (
           <circle
             key={row.x}
             cx={140 + row.x * 90}
@@ -106,6 +106,8 @@ function LineGraph() {
             fill="#06b6d4"
             stroke="#ffffff"
             strokeWidth="2"
+            className="anim-pop"
+            style={{ animationDelay: `${0.5 + index * 0.35}s` }}
           />
         ))}
         <text x="520" y="330" fill="#475467" fontSize="18" fontStyle="italic">
@@ -179,6 +181,14 @@ export default function FuncoesPage() {
             </strong>
             . Os parênteses só indicam qual número entrou na máquina.
           </p>
+
+          <div aria-hidden="true" className="mt-8 flex flex-wrap items-center justify-center gap-3 rounded-2xl border border-borda bg-superficie p-6 text-center">
+            <span className="anim-machine-in rounded-xl bg-fundo px-4 py-3 font-bold text-texto">entra x = 3</span>
+            <span className="text-2xl text-primaria">→</span>
+            <span className="rounded-xl bg-profundo px-5 py-3 font-bold text-ciano">f(x) = 2x + 1</span>
+            <span className="text-2xl text-primaria">→</span>
+            <span className="anim-machine-out rounded-xl bg-fundo px-4 py-3 font-bold text-texto">sai f(3) = 7</span>
+          </div>
           <p className="mt-4 text-lg leading-relaxed text-texto-secundario">
             Dois nomes que você vai ver muito: o conjunto das entradas
             possíveis é o <strong className="text-texto">domínio</strong>, e o
@@ -348,6 +358,13 @@ export default function FuncoesPage() {
               funções antes do cálculo.
             </li>
           </ul>
+        </section>
+
+
+        <section aria-labelledby="atividades" className="mt-14 rounded-2xl border border-primaria/30 bg-superficie p-6 sm:p-8">
+          <h2 id="atividades" className="text-2xl font-bold tracking-tight text-texto">Pratique com atividades interativas</h2>
+          <p className="mt-3 leading-relaxed text-texto-secundario">Dez questões com feedback imediato e explicação de cada resposta, pra fixar o conceito de função.</p>
+          <Link href="/aprender/funcoes/atividades" className="mt-6 inline-flex min-h-12 items-center rounded-xl bg-primaria px-6 font-medium text-white transition-colors hover:bg-primaria-hover">Começar as atividades</Link>
         </section>
 
         <section
