@@ -15,7 +15,7 @@ const GOOGLE_PLAY_URL =
 
 export default function AprenderPage() {
   return (
-    <div className="mx-auto max-w-[1120px] px-4 py-14 sm:px-6 lg:py-20">
+    <div className="mx-auto max-w-[1280px] px-4 py-14 sm:px-6 lg:py-20">
       <p className="font-medium uppercase tracking-[0.18em] text-primaria">
         Aulas públicas
       </p>

@@ -1,6 +1,7 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
 import ProtecaoAula from "@/components/progresso/ProtecaoAula";
+import BarraLateral from "@/components/layout/BarraLateral";
 
 export const metadata: Metadata = {
   title: "Trigonometria: seno, cosseno e o círculo",
@@ -88,7 +89,8 @@ function SenoGraph() {
 export default function TrigonometriaPage() {
   return (
     <ProtecaoAula aulaId="trigonometria">
-      <article className="mx-auto max-w-[1120px] px-4 py-12 sm:px-6 lg:py-16">
+      <article className="mx-auto grid max-w-[1280px] gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:py-16">
+      <div className="min-w-0">
         <nav aria-label="Você está aqui" className="text-sm text-texto-secundario">
           <Link href="/aprender" className="font-medium text-primaria hover:underline">
             Aprender
@@ -245,7 +247,9 @@ export default function TrigonometriaPage() {
             </Link>
           </div>
         </div>
-      </article>
+        </div>
+      <BarraLateral atual="trigonometria" />
+    </article>
     </ProtecaoAula>
   );
 }
